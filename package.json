@@ -1,0 +1,25 @@
+{
+  "name": "muninexus",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "start": "node apps/api/src/server.ts",
+    "test": "node --test tests/*.test.ts",
+    "check": "node --check apps/api/src/server.ts && node --check apps/api/src/probes.ts"
+  },
+  "dependencies": {
+    "mongodb": "6.20.0",
+    "oracledb": "6.10.0",
+    "pg": "8.16.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "@types/oracledb": "^6.10.4",
+    "@types/pg": "^8.23.1",
+    "typescript": "5.9"
+  }
+}

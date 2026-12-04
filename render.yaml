@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: muninexus-api
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 24.23.0
+      - key: PROBE_TOKEN
+        sync: false
+      - key: PG_URL
+        sync: false
+      - key: ORACLE_USER
+        value: MUNINEXUS_PROBE
+      - key: ORACLE_PASSWORD
+        sync: false
+      - key: ORACLE_CONNECT_STRING
+        sync: false
+      - key: ORACLE_CONFIG_DIR
+        value: /etc/secrets
+      - key: ORACLE_WALLET_LOCATION
+        value: /etc/secrets
+      - key: ORACLE_WALLET_PASSWORD
+        sync: false
+      - key: MONGO_URI
+        sync: false
+      - key: MONGO_DB
+        value: muninexus_db

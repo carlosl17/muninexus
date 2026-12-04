@@ -1,0 +1,14 @@
+﻿ID,Componente,Evidencia,Instrucción,Estado
+E01,PG,DDL y restricciones,Ejecutar 01_esquema.sql y prueba FK inválida,Pendiente de ejecución
+E02,PG,DML,"Ejecutar semilla, comparar COUNT por tabla",Pendiente de ejecución
+E03,PG,Consultas,"Ejecutar J01–J15, S01–S08 y cinco vistas",Pendiente de ejecución
+E04,PG,Rutinas y seguridad,"CALL, funciones, permisos y prueba de concurrencia",Pendiente de ejecución
+E05,Oracle,DDL/DML,Ejecutar scripts equivalentes y contar filas,Pendiente de ejecución
+E06,Oracle,Consultas y PL/SQL,"JOIN, funciones, procedimientos, vistas y roles",Pendiente de ejecución
+E07,MongoDB,Documentos,"Ejecutar seed y operaciones M01–M15, A01–A05 y U01–U05",Pendiente de ejecución
+E08,Análisis,Exportación,Exportar CSV real y cotejar indicadores,Pendiente de ejecución
+E09,API,Conectividad,Ejecutar pruebas C01–C08,Pendiente de ejecución
+E10,Web,Persistencia,Registrar trámite/incidencia y recargar,Pendiente de ejecución
+E11,Web,Seguridad y responsive,"Pruebas por rol, resolución y zoom",Pendiente de ejecución
+E12,Nube,URL pública,Acceder desde red externa y verificar los tres motores,Pendiente de ejecución
+E13,Sustentación,Demo,Ejecutar recorrido 20 min con todos los integrantes,Pendiente de ejecución

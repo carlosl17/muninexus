@@ -1,0 +1,5 @@
+MUNINEXUS — ETAPA I (borrador técnico)
+Los scripts no han sido ejecutados en PostgreSQL, Oracle ni MongoDB. No son evidencias.
+Ejecutar 01, 02, 03, 04 por motor en esquema vacío. Oracle: usar SQLcl o SQL Developer como script; PostgreSQL: psql/DBeaver. MongoDB: mongosh, ejecutar 01 y 02. Cassandra exclusivamente teórico. Las cuentas semilla están inactivas y requieren aprovisionamiento con hash válido. No usar ADMIN como cuenta de aplicación.
+Los CSV son matrices y semilla sintética, no exportación desde motor. Diagramas DOT editables y SVG/PNG.
+Pendientes: ejecución, triggers y roles según proveedor, validadores avanzados, evidencias, Excel, PowerPoint, GitHub y despliegue (Etapa II); revisión íntegra de seis tesis.

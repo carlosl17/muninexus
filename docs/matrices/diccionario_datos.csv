@@ -1,0 +1,105 @@
+﻿Tabla,Campo,Descripción,PostgreSQL,Oracle,PK,FK,Nulabilidad,Unicidad,Restricciones tabla
+sede,id,Identificador interno,BIGINT identidad,NUMBER(10) identidad,Sí,,No,Sí,
+sede,codigo,Código de sede,VARCHAR(20),VARCHAR2(20),No,,No,Sí,
+sede,nombre,Nombre de sede,VARCHAR(100),VARCHAR2(100),No,,No,No,
+gerencia,id,Identificador interno,BIGINT identidad,NUMBER(10) identidad,Sí,,No,Sí,
+gerencia,nombre,Denominación,VARCHAR(100),VARCHAR2(100),No,,No,Sí,
+area,id,Identificador interno,BIGINT identidad,NUMBER(10) identidad,Sí,,No,Sí,"UNIQUE (gerencia_id,nombre)"
+area,gerencia_id,Gerencia responsable,BIGINT,NUMBER(10),No,gerencia,No,No,"UNIQUE (gerencia_id,nombre)"
+area,nombre,Denominación,VARCHAR(100),VARCHAR2(100),No,,No,No,"UNIQUE (gerencia_id,nombre)"
+trabajador,id,Identificador interno,BIGINT identidad,NUMBER(10) identidad,Sí,,No,Sí,
+trabajador,sede_id,Sede de trabajo,BIGINT,NUMBER(10),No,sede,No,No,
+trabajador,area_id,Área responsable,BIGINT,NUMBER(10),No,area,No,No,
+trabajador,codigo,Código interno,VARCHAR(20),VARCHAR2(20),No,,No,Sí,
+trabajador,nombre,Nombre ficticio,VARCHAR(100),VARCHAR2(100),No,,No,No,
+trabajador,activo,Indicador de habilitación,SMALLINT,NUMBER(1),No,,No,No,
+ciudadano,id,Identificador interno,BIGINT identidad,NUMBER(10) identidad,Sí,,No,Sí,
+ciudadano,codigo,Código sintético,VARCHAR(20),VARCHAR2(20),No,,No,Sí,
+ciudadano,nombre,Nombre ficticio,VARCHAR(100),VARCHAR2(100),No,,No,No,
+ciudadano,correo,Correo de prueba,VARCHAR(150),VARCHAR2(150),No,,No,Sí,
+ciudadano,activo,Indicador de habilitación,SMALLINT,NUMBER(1),No,,No,No,
+rol,id,Identificador interno,BIGINT identidad,NUMBER(10) identidad,Sí,,No,Sí,
+rol,nombre,Nombre de rol,VARCHAR(40),VARCHAR2(40),No,,No,Sí,
+permiso,id,Identificador interno,BIGINT identidad,NUMBER(10) identidad,Sí,,No,Sí,
+permiso,codigo,Acción del sistema,VARCHAR(60),VARCHAR2(60),No,,No,Sí,
+rol_permiso,id,Identificador interno,BIGINT identidad,NUMBER(10) identidad,Sí,,No,Sí,"UNIQUE (rol_id,permiso_id)"
+rol_permiso,rol_id,Rol,BIGINT,NUMBER(10),No,rol,No,No,"UNIQUE (rol_id,permiso_id)"
+rol_permiso,permiso_id,Permiso,BIGINT,NUMBER(10),No,permiso,No,No,"UNIQUE (rol_id,permiso_id)"
+usuario,id,Identificador interno,BIGINT identidad,NUMBER(10) identidad,Sí,,No,Sí,CHECK ((ciudadano_id IS NULL AND trabajador_id IS NOT NULL) OR (ciudadano_id IS NOT NULL AND trabajador_id IS NULL))
+usuario,login,Identificador de inicio de sesión,VARCHAR(80),VARCHAR2(80),No,,No,Sí,CHECK ((ciudadano_id IS NULL AND trabajador_id IS NOT NULL) OR (ciudadano_id IS NOT NULL AND trabajador_id IS NULL))
+usuario,clave_hash,Hash de contraseña,VARCHAR(255),VARCHAR2(255),No,,No,No,CHECK ((ciudadano_id IS NULL AND trabajador_id IS NOT NULL) OR (ciudadano_id IS NOT NULL AND trabajador_id IS NULL))
+usuario,rol_id,Rol asignado,BIGINT,NUMBER(10),No,rol,No,No,CHECK ((ciudadano_id IS NULL AND trabajador_id IS NOT NULL) OR (ciudadano_id IS NOT NULL AND trabajador_id IS NULL))
+usuario,ciudadano_id,Ciudadano vinculado,BIGINT,NUMBER(10),No,ciudadano,Sí,Sí,CHECK ((ciudadano_id IS NULL AND trabajador_id IS NOT NULL) OR (ciudadano_id IS NOT NULL AND trabajador_id IS NULL))
+usuario,trabajador_id,Trabajador vinculado,BIGINT,NUMBER(10),No,trabajador,Sí,Sí,CHECK ((ciudadano_id IS NULL AND trabajador_id IS NOT NULL) OR (ciudadano_id IS NOT NULL AND trabajador_id IS NULL))
+usuario,activo,Indicador de acceso,SMALLINT,NUMBER(1),No,,No,No,CHECK ((ciudadano_id IS NULL AND trabajador_id IS NOT NULL) OR (ciudadano_id IS NOT NULL AND trabajador_id IS NULL))
+categoria_servicio,id,Identificador interno,BIGINT identidad,NUMBER(10) identidad,Sí,,No,Sí,
+categoria_servicio,nombre,Categoría,VARCHAR(100),VARCHAR2(100),No,,No,Sí,
+servicio,id,Identificador interno,BIGINT identidad,NUMBER(10) identidad,Sí,,No,Sí,CHECK (plazo_dias > 0)
+servicio,categoria_id,Categoría,BIGINT,NUMBER(10),No,categoria_servicio,No,No,CHECK (plazo_dias > 0)
+servicio,area_id,Área encargada,BIGINT,NUMBER(10),No,area,No,No,CHECK (plazo_dias > 0)
+servicio,codigo,Código de servicio,VARCHAR(20),VARCHAR2(20),No,,No,Sí,CHECK (plazo_dias > 0)
+servicio,nombre,Denominación,VARCHAR(120),VARCHAR2(120),No,,No,No,CHECK (plazo_dias > 0)
+servicio,plazo_dias,Plazo objetivo en días calendario,BIGINT,NUMBER(10),No,,No,No,CHECK (plazo_dias > 0)
+servicio,activo,Disponibilidad,SMALLINT,NUMBER(1),No,,No,No,CHECK (plazo_dias > 0)
+estado_solicitud,id,Identificador interno,BIGINT identidad,NUMBER(10) identidad,Sí,,No,Sí,
+estado_solicitud,codigo,Estado de flujo,VARCHAR(20),VARCHAR2(20),No,,No,Sí,
+estado_solicitud,nombre,Descripción,VARCHAR(60),VARCHAR2(60),No,,No,No,
+solicitud,id,Identificador interno,BIGINT identidad,NUMBER(10) identidad,Sí,,No,Sí,CHECK (fecha_limite >= fecha_registro); CHECK (fecha_cierre IS NULL OR fecha_cierre >= fecha_registro); CHECK (version >= 0)
+solicitud,codigo,Código de seguimiento,VARCHAR(30),VARCHAR2(30),No,,No,Sí,CHECK (fecha_limite >= fecha_registro); CHECK (fecha_cierre IS NULL OR fecha_cierre >= fecha_registro); CHECK (version >= 0)
+solicitud,ciudadano_id,Solicitante,BIGINT,NUMBER(10),No,ciudadano,No,No,CHECK (fecha_limite >= fecha_registro); CHECK (fecha_cierre IS NULL OR fecha_cierre >= fecha_registro); CHECK (version >= 0)
+solicitud,servicio_id,Servicio requerido,BIGINT,NUMBER(10),No,servicio,No,No,CHECK (fecha_limite >= fecha_registro); CHECK (fecha_cierre IS NULL OR fecha_cierre >= fecha_registro); CHECK (version >= 0)
+solicitud,sede_id,Sede receptora,BIGINT,NUMBER(10),No,sede,No,No,CHECK (fecha_limite >= fecha_registro); CHECK (fecha_cierre IS NULL OR fecha_cierre >= fecha_registro); CHECK (version >= 0)
+solicitud,estado_id,Estado actual,BIGINT,NUMBER(10),No,estado_solicitud,No,No,CHECK (fecha_limite >= fecha_registro); CHECK (fecha_cierre IS NULL OR fecha_cierre >= fecha_registro); CHECK (version >= 0)
+solicitud,fecha_registro,Fecha de ingreso,DATE,DATE,No,,No,No,CHECK (fecha_limite >= fecha_registro); CHECK (fecha_cierre IS NULL OR fecha_cierre >= fecha_registro); CHECK (version >= 0)
+solicitud,fecha_limite,Plazo acordado al registrar,DATE,DATE,No,,No,No,CHECK (fecha_limite >= fecha_registro); CHECK (fecha_cierre IS NULL OR fecha_cierre >= fecha_registro); CHECK (version >= 0)
+solicitud,fecha_cierre,Fecha de cierre,DATE,DATE,No,,Sí,No,CHECK (fecha_limite >= fecha_registro); CHECK (fecha_cierre IS NULL OR fecha_cierre >= fecha_registro); CHECK (version >= 0)
+solicitud,asunto,Resumen del trámite,VARCHAR(200),VARCHAR2(200),No,,No,No,CHECK (fecha_limite >= fecha_registro); CHECK (fecha_cierre IS NULL OR fecha_cierre >= fecha_registro); CHECK (version >= 0)
+solicitud,version,Control optimista,BIGINT,NUMBER(10),No,,No,No,CHECK (fecha_limite >= fecha_registro); CHECK (fecha_cierre IS NULL OR fecha_cierre >= fecha_registro); CHECK (version >= 0)
+asignacion,id,Identificador interno,BIGINT identidad,NUMBER(10) identidad,Sí,,No,Sí,CHECK (fecha_fin IS NULL OR fecha_fin >= fecha_inicio)
+asignacion,solicitud_id,Trámite,BIGINT,NUMBER(10),No,solicitud,No,No,CHECK (fecha_fin IS NULL OR fecha_fin >= fecha_inicio)
+asignacion,trabajador_id,Responsable,BIGINT,NUMBER(10),No,trabajador,No,No,CHECK (fecha_fin IS NULL OR fecha_fin >= fecha_inicio)
+asignacion,fecha_inicio,Inicio de asignación,DATE,DATE,No,,No,No,CHECK (fecha_fin IS NULL OR fecha_fin >= fecha_inicio)
+asignacion,fecha_fin,Fin de asignación,DATE,DATE,No,,Sí,No,CHECK (fecha_fin IS NULL OR fecha_fin >= fecha_inicio)
+historial_solicitud,id,Identificador interno,BIGINT identidad,NUMBER(10) identidad,Sí,,No,Sí,
+historial_solicitud,solicitud_id,Trámite,BIGINT,NUMBER(10),No,solicitud,No,No,
+historial_solicitud,estado_id,Estado alcanzado,BIGINT,NUMBER(10),No,estado_solicitud,No,No,
+historial_solicitud,trabajador_id,Actor municipal,BIGINT,NUMBER(10),No,trabajador,Sí,No,
+historial_solicitud,fecha_evento,Fecha de transición,DATE,DATE,No,,No,No,
+historial_solicitud,observacion,Motivo o detalle,VARCHAR(200),VARCHAR2(200),No,,No,No,
+atencion,id,Identificador interno,BIGINT identidad,NUMBER(10) identidad,Sí,,No,Sí,
+atencion,solicitud_id,Trámite,BIGINT,NUMBER(10),No,solicitud,No,No,
+atencion,trabajador_id,Operador,BIGINT,NUMBER(10),No,trabajador,No,No,
+atencion,fecha_atencion,Fecha de actividad,DATE,DATE,No,,No,No,
+atencion,detalle,Resumen,VARCHAR(200),VARCHAR2(200),No,,No,No,
+concepto_pago,id,Identificador interno,BIGINT identidad,NUMBER(10) identidad,Sí,,No,Sí,CHECK (importe >= 0)
+concepto_pago,servicio_id,Servicio asociado,BIGINT,NUMBER(10),No,servicio,No,No,CHECK (importe >= 0)
+concepto_pago,nombre,Concepto,VARCHAR(100),VARCHAR2(100),No,,No,No,CHECK (importe >= 0)
+concepto_pago,importe,Tarifa sintética,"NUMERIC(12,2)","NUMBER(12,2)",No,,No,No,CHECK (importe >= 0)
+pago,id,Identificador interno,BIGINT identidad,NUMBER(10) identidad,Sí,,No,Sí,"CHECK (estado IN ('REGISTRADO','ANULADO'))"
+pago,solicitud_id,Trámite relacionado,BIGINT,NUMBER(10),No,solicitud,No,No,"CHECK (estado IN ('REGISTRADO','ANULADO'))"
+pago,codigo,Identificador de pago,VARCHAR(30),VARCHAR2(30),No,,No,Sí,"CHECK (estado IN ('REGISTRADO','ANULADO'))"
+pago,fecha_pago,Fecha de registro,DATE,DATE,No,,No,No,"CHECK (estado IN ('REGISTRADO','ANULADO'))"
+pago,estado,REGISTRADO o ANULADO,VARCHAR(20),VARCHAR2(20),No,,No,No,"CHECK (estado IN ('REGISTRADO','ANULADO'))"
+detalle_pago,id,Identificador interno,BIGINT identidad,NUMBER(10) identidad,Sí,,No,Sí,CHECK (cantidad > 0); CHECK (importe_unitario >= 0)
+detalle_pago,pago_id,Cabecera,BIGINT,NUMBER(10),No,pago,No,No,CHECK (cantidad > 0); CHECK (importe_unitario >= 0)
+detalle_pago,concepto_id,Concepto,BIGINT,NUMBER(10),No,concepto_pago,No,No,CHECK (cantidad > 0); CHECK (importe_unitario >= 0)
+detalle_pago,cantidad,Unidades,BIGINT,NUMBER(10),No,,No,No,CHECK (cantidad > 0); CHECK (importe_unitario >= 0)
+detalle_pago,importe_unitario,Importe en el momento del pago,"NUMERIC(12,2)","NUMBER(12,2)",No,,No,No,CHECK (cantidad > 0); CHECK (importe_unitario >= 0)
+cita,id,Identificador interno,BIGINT identidad,NUMBER(10) identidad,Sí,,No,Sí,"CHECK (estado IN ('PROGRAMADA','ATENDIDA','CANCELADA'))"
+cita,ciudadano_id,Solicitante,BIGINT,NUMBER(10),No,ciudadano,No,No,"CHECK (estado IN ('PROGRAMADA','ATENDIDA','CANCELADA'))"
+cita,servicio_id,Servicio,BIGINT,NUMBER(10),No,servicio,No,No,"CHECK (estado IN ('PROGRAMADA','ATENDIDA','CANCELADA'))"
+cita,sede_id,Sede,BIGINT,NUMBER(10),No,sede,No,No,"CHECK (estado IN ('PROGRAMADA','ATENDIDA','CANCELADA'))"
+cita,fecha_hora,Fecha y hora local,TIMESTAMP,TIMESTAMP,No,,No,No,"CHECK (estado IN ('PROGRAMADA','ATENDIDA','CANCELADA'))"
+cita,estado,Estado de reserva,VARCHAR(20),VARCHAR2(20),No,,No,No,"CHECK (estado IN ('PROGRAMADA','ATENDIDA','CANCELADA'))"
+inspeccion,id,Identificador interno,BIGINT identidad,NUMBER(10) identidad,Sí,,No,Sí,"CHECK (estado IN ('PROGRAMADA','REALIZADA','CANCELADA'))"
+inspeccion,solicitud_id,Trámite asociado,BIGINT,NUMBER(10),No,solicitud,No,No,"CHECK (estado IN ('PROGRAMADA','REALIZADA','CANCELADA'))"
+inspeccion,trabajador_id,Inspector,BIGINT,NUMBER(10),No,trabajador,No,No,"CHECK (estado IN ('PROGRAMADA','REALIZADA','CANCELADA'))"
+inspeccion,fecha_programada,Fecha prevista,DATE,DATE,No,,No,No,"CHECK (estado IN ('PROGRAMADA','REALIZADA','CANCELADA'))"
+inspeccion,estado,Estado de programación,VARCHAR(20),VARCHAR2(20),No,,No,No,"CHECK (estado IN ('PROGRAMADA','REALIZADA','CANCELADA'))"
+outbox_evento,id,Identificador interno,BIGINT identidad,NUMBER(10) identidad,Sí,,No,Sí,"CHECK (estado IN ('PENDIENTE','ENVIADO','ERROR'))"
+outbox_evento,solicitud_id,Agregado relacionado,BIGINT,NUMBER(10),No,solicitud,No,No,"CHECK (estado IN ('PENDIENTE','ENVIADO','ERROR'))"
+outbox_evento,tipo,Tipo de evento,VARCHAR(50),VARCHAR2(50),No,,No,No,"CHECK (estado IN ('PENDIENTE','ENVIADO','ERROR'))"
+outbox_evento,clave_evento,Clave idempotente,VARCHAR(80),VARCHAR2(80),No,,No,Sí,"CHECK (estado IN ('PENDIENTE','ENVIADO','ERROR'))"
+outbox_evento,payload,JSON serializado,VARCHAR(2000),VARCHAR2(2000),No,,No,No,"CHECK (estado IN ('PENDIENTE','ENVIADO','ERROR'))"
+outbox_evento,fecha_creacion,Fecha de emisión,TIMESTAMP,TIMESTAMP,No,,No,No,"CHECK (estado IN ('PENDIENTE','ENVIADO','ERROR'))"
+outbox_evento,estado,Estado de entrega,VARCHAR(20),VARCHAR2(20),No,,No,No,"CHECK (estado IN ('PENDIENTE','ENVIADO','ERROR'))"

@@ -1,0 +1,15 @@
+id,criterio,evidencia,estado
+F01-01,Conservar Etapa I,Originales y anexos incluidos,VERIFICADO_ARCHIVOS
+F01-02,Node 24 y dependencias instaladas en Windows,Captura terminal,PENDIENTE
+F01-03,Prueba HTTP y seguridad con dobles de prueba,pruebas_unitarias_entorno_generacion.txt,OK_LOCAL_SIMULADO
+F01-04,OCI Always Free activo y costo cero,Captura plan y consola,PENDIENTE
+F01-05,Neon Free activo y costo cero,Captura plan y consola,PENDIENTE
+F01-06,Atlas Free activo y costo cero,Captura plan y consola,PENDIENTE
+F01-07,Oracle procedimiento VALID y usuario no ADMIN,Captura SQL,PENDIENTE
+F01-08,PostgreSQL SELECT real desde Render,JSON remoto,PENDIENTE
+F01-09,Oracle SELECT y PL/SQL real desde Render,JSON remoto,PENDIENTE
+F01-10,MongoDB ping y CRUD real desde Render,JSON remoto,PENDIENTE
+F01-11,API HTTPS y red restringida,Captura health y ACL enmascarada,PENDIENTE
+F01-12,Presupuesto y cuotas confirmados,Captura planes y revision limites,PENDIENTE
+F01-13,Repositorio GitHub sin secretos,Revision git y URL real,PENDIENTE
+F01-14,Evaluacion restricciones administrativas,Registro de permisos y limitaciones,PENDIENTE

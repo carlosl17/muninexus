@@ -1,0 +1,15 @@
+digraph G {graph [rankdir=TB, bgcolor="white", pad="0.18", nodesep="0.30",ranksep="0.50"]; node [shape=box,style="rounded,filled",fillcolor="#eef5fa",color="#12334d",fontname="DejaVu Sans",fontsize=11,margin="0.15,0.10"];edge [color="#306879",fontname="DejaVu Sans",fontsize=9];
+u [label="Usuarios / navegador"];
+f [label="Frontend Next.js\nVercel o Netlify"];
+api [label="API Node.js\nRender o runtime Node"];
+pg [label="PostgreSQL / Neon\nTransacciones"];
+ora [label="Oracle OCI Free\nModelo equivalente"];
+mg [label="MongoDB Atlas Free\nDocumentos"];
+cas [label="Cassandra\nDiseño teórico"];
+u -> f [label="HTTPS"];
+f -> api [label="HTTPS"];
+api -> pg [label="TLS"];
+api -> ora [label="TLS / mTLS"];
+api -> mg [label="TLS"];
+pg -> cas [label="propuesta futura"];
+}

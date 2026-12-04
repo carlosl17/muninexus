@@ -1,0 +1,17 @@
+node_modules/
+.env
+.env.*
+!.env.example
+wallet*/
+**/wallet*/
+**/tnsnames.ora
+**/sqlnet.ora
+**/ewallet.*
+**/cwallet.*
+**/*.pem
+**/*.p12
+**/*.jks
+**/secrets/
+**/Wallet*.zip
+**/Wallet*.ZIP
+*.log

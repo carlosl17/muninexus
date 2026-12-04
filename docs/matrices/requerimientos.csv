@@ -1,0 +1,29 @@
+﻿ID,Módulo,Requerimiento,Actor,BD,Aceptación,Prioridad,Estado
+RF01,Portal,Consultar catálogo y sedes,Ciudadano,PG,Listado de servicios activos,Alta,Diseñado
+RF02,Autenticación,Iniciar y cerrar sesión,Todos,PG,Sesión válida y cierre revocado,Alta,Diseñado
+RF03,Ciudadano,Registrar ciudadano de prueba,Ciudadano,PG,Código único; datos válidos,Alta,Diseñado
+RF04,Ciudadano,Consultar perfil propio,Ciudadano,PG,Solo datos propios,Alta,Diseñado
+RF05,Servicios,Administrar catálogo,Administrador,PG,Cambios persistentes,Alta,Diseñado
+RF06,Solicitudes,Registrar solicitud,Ciudadano,PG,Código único y estado inicial,Alta,Diseñado
+RF07,Solicitudes,Consultar historial,Ciudadano,PG,Solo solicitudes propias,Alta,Diseñado
+RF08,Asignación,Asignar responsable,Supervisor,PG,Responsable de sede y área válida,Alta,Diseñado
+RF09,Atención,Registrar actividad,Operador,PG,Asignación vigente requerida,Alta,Diseñado
+RF10,Atención,Cambiar estado,Operador,PG,Transición y versión válidas,Alta,Diseñado
+RF11,Atención,Cerrar solicitud,Operador,PG,Fecha e historial consistentes,Alta,Diseñado
+RF12,Incidencias,Registrar incidencia,Ciudadano,MongoDB,Documento con referencia válida,Alta,Diseñado
+RF13,Incidencias,Actualizar incidencia,Supervisor,MongoDB,Versión incrementada,Alta,Diseñado
+RF14,Inspecciones,Programar visita,Supervisor,PG,Fecha y responsable registrados,Alta,Diseñado
+RF15,Inspecciones,Guardar ficha de campo,Inspector,MongoDB,Documento vinculado a programación,Alta,Diseñado
+RF16,Encuestas,Registrar satisfacción,Ciudadano,MongoDB,Una respuesta por solicitud atendida,Alta,Diseñado
+RF17,Pagos,Registrar pago simulado,Operador,PG,Detalle e importe persistentes,Alta,Diseñado
+RF18,Pagos,Consultar constancia simulada,Ciudadano,PG,Leyenda académica,Alta,Diseñado
+RF19,Sedes,Administrar sedes y áreas,Administrador,PG,Relaciones válidas,Alta,Diseñado
+RF20,Usuarios,Gestionar cuentas y roles,Administrador,PG,Permisos efectivos,Alta,Diseñado
+RF21,Dashboard,Visualizar indicadores,Gerente,PG/MongoDB,Totales consistentes,Alta,Diseñado
+RF22,Reportes,Exportar CSV/Excel/PDF,Gerente,PG/MongoDB,Filtros y cifras coincidentes,Alta,Diseñado
+RF23,Laboratorio,Comparar consultas relacionales,Administrador,PG/Oracle,Misma semilla y resultados equivalentes,Alta,Diseñado
+RF24,Laboratorio,Ejecutar rutinas permitidas,Administrador,Oracle/PG,Solo operaciones autorizadas,Alta,Diseñado
+RF25,Laboratorio,Comprobar conexiones,Administrador,3 motores,Consulta real sin mostrar secretos,Alta,Diseñado
+RF26,Notificaciones,Consultar avisos internos,Ciudadano,MongoDB,Estado leído persistente,Media,Diseñado
+RF27,Auditoría,Consultar eventos,Administrador,MongoDB,Eventos con identificador único,Media,Diseñado
+RF28,Citas,Reservar atención,Ciudadano,PG,Cita válida sin conflictos según reglas,Media,Diseñado

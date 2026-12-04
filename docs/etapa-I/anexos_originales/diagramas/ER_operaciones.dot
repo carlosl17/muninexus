@@ -1,0 +1,27 @@
+digraph G {graph [rankdir=TB, bgcolor="white", pad="0.18", nodesep="0.30",ranksep="0.50"]; node [shape=box,style="rounded,filled",fillcolor="#eef5fa",color="#12334d",fontname="DejaVu Sans",fontsize=11,margin="0.15,0.10"];edge [color="#306879",fontname="DejaVu Sans",fontsize=9];
+solicitud [label="solicitud\nPK id\nciudadano_id (FK)\nservicio_id (FK)\nsede_id (FK)\nestado_id (FK)"];
+servicio [label="servicio\nPK id\ncategoria_id (FK)\narea_id (FK)"];
+ciudadano [label="ciudadano\nPK id\n"];
+sede [label="sede\nPK id\n"];
+trabajador [label="trabajador\nPK id\nsede_id (FK)\narea_id (FK)"];
+concepto_pago [label="concepto_pago\nPK id\nservicio_id (FK)"];
+pago [label="pago\nPK id\nsolicitud_id (FK)"];
+detalle_pago [label="detalle_pago\nPK id\npago_id (FK)\nconcepto_id (FK)"];
+cita [label="cita\nPK id\nciudadano_id (FK)\nservicio_id (FK)\nsede_id (FK)"];
+inspeccion [label="inspeccion\nPK id\nsolicitud_id (FK)\ntrabajador_id (FK)"];
+outbox_evento [label="outbox_evento\nPK id\nsolicitud_id (FK)"];
+ciudadano -> solicitud [label="1 : N"];
+servicio -> solicitud [label="1 : N"];
+sede -> solicitud [label="1 : N"];
+sede -> trabajador [label="1 : N"];
+servicio -> concepto_pago [label="1 : N"];
+solicitud -> pago [label="1 : N"];
+pago -> detalle_pago [label="1 : N"];
+concepto_pago -> detalle_pago [label="1 : N"];
+ciudadano -> cita [label="1 : N"];
+servicio -> cita [label="1 : N"];
+sede -> cita [label="1 : N"];
+solicitud -> inspeccion [label="1 : N"];
+trabajador -> inspeccion [label="1 : N"];
+solicitud -> outbox_evento [label="1 : N"];
+}

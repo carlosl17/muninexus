@@ -1,0 +1,15 @@
+digraph G {graph [rankdir=TB, bgcolor="white", pad="0.18", nodesep="0.30",ranksep="0.50"]; node [shape=box,style="rounded,filled",fillcolor="#eef5fa",color="#12334d",fontname="DejaVu Sans",fontsize=11,margin="0.15,0.10"];edge [color="#306879",fontname="DejaVu Sans",fontsize=9];
+a [label="Alcaldía ficticia"];
+g [label="Gerencia municipal"];
+s [label="Servicios a la ciudad"];
+e [label="Desarrollo económico"];
+ad [label="Administración"];
+so [label="Desarrollo social"];
+n [label="Sedes Norte / Sur / Este / Central"];
+a -> g [label=""];
+g -> s [label=""];
+g -> e [label=""];
+g -> ad [label=""];
+g -> so [label=""];
+g -> n [label="coordinación"];
+}

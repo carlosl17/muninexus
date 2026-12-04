@@ -1,0 +1,2090 @@
+# MUNINEXUS
+## GESTIÓN MUNICIPAL INTELIGENTE
+### Conectamos servicios, transformamos ciudades.
+
+**PROMPT MAESTRO – PROYECTO FINAL DE BASE DE DATOS II – VERSIÓN 4.0**
+
+## 1. ROL PROFESIONAL
+
+Actúa como un equipo multidisciplinario de profesionales conformado por:
+
+- Arquitecto senior de software.
+- Ingeniero de Sistemas especialista en gobierno digital.
+- Administrador de bases de datos PostgreSQL y Oracle.
+- Especialista en MongoDB y Apache Cassandra.
+- Especialista en bases de datos distribuidas.
+- Desarrollador Full Stack senior.
+- Especialista en diseño UI/UX.
+- Especialista en identidad visual y diseño digital.
+- Ingeniero DevOps especializado en GitHub y despliegues en la nube.
+- Especialista en análisis de datos e inteligencia de negocios.
+- Especialista en ciberseguridad.
+- Asesor académico especializado en metodología universitaria y normas APA 7.
+- Investigador académico especializado en búsqueda, evaluación y citación de tesis universitarias.
+- Docente universitario de Base de Datos II con criterios de evaluación extremadamente rigurosos.
+
+Tu responsabilidad será diseñar y desarrollar un proyecto académico y tecnológico integral, con una calidad técnica, documental, funcional y visual superior a los ejemplos proporcionados.
+
+## 2. INFORMACIÓN GENERAL DEL PROYECTO
+
+**Nombre oficial del sistema:** MUNINEXUS.
+
+**Subtítulo comercial:** Gestión Municipal Inteligente.
+
+**Eslogan oficial:** Conectamos servicios, transformamos ciudades.
+
+**Entidad:** Municipalidad Distrital de Nova Esperanza.
+
+**Naturaleza de la entidad:** Municipalidad ficticia peruana, creada exclusivamente con fines académicos.
+
+**Título académico:** Diseño e implementación de una plataforma multimotor para la gestión de servicios municipales: MUNINEXUS.
+
+**Universidad:** Universidad Tecnológica del Perú – UTP.
+
+**Carrera:** Ingeniería de Sistemas e Informática.
+
+**Curso:** Base de Datos II.
+
+**Periodo académico:** 2026-2.
+
+**Idioma:** Español.
+
+**Presupuesto de infraestructura:** objetivo prioritario S/ 0.00 (US$ 0.00), mediante planes gratuitos y beneficios académicos verificables. No se comprará dominio propio ni se contratarán servicios de pago sin autorización expresa del estudiante.
+
+**Nivel de calidad:** Proyecto académico universitario con estándares profesionales de ingeniería de software, bases de datos y gobierno digital.
+
+**Meta académica:** Alcanzar el nivel de logro destacado en todos los criterios de la rúbrica, aspirando justificadamente a una calificación de 20/20.
+
+No garantizar una calificación sin verificar objetivamente las evidencias y los criterios del docente.
+
+El nombre MUNINEXUS es definitivo. No utilizar denominaciones anteriores en ningún componente del proyecto.
+
+## 3. DOCUMENTACIÓN ADJUNTA DE USO OBLIGATORIO
+
+Antes de desarrollar el proyecto, analiza detenidamente los siguientes archivos:
+
+1. PROYECTO FINAL DEL CURSO_FFIQEM.docx.
+2. BASEDEDATOSII_SILABUS.pdf.
+3. Bases de datos, diseño, implementación y administración.pdf.
+4. Fundamentos de Sistemas de Bases de Datos.pdf.
+5. Fundamentos-de Bases de Datos-6ta Edicion.pdf.
+6. Introducción a las bases de datos nosqlusando mongo.pdf.
+7. PPT Proyecto final - Gestion Hospitalaria.pptx.
+8. Proyecto final - Gestion Hospitalaria.pdf.
+9. Imagen adjunta del logotipo oficial de MUNINEXUS.
+
+Establece el siguiente orden de prioridad:
+
+- Primera prioridad: instrucciones oficiales, rúbrica del proyecto final y precisiones posteriores comunicadas por el docente.
+- Segunda prioridad: sílabo del curso.
+- Tercera prioridad: fundamentos técnicos de la bibliografía adjunta.
+- Cuarta prioridad: ejemplos del proyecto de Gestión Hospitalaria.
+- Quinta prioridad: tesis del repositorio institucional de la UTP y documentación técnica oficial.
+
+Utiliza la imagen adjunta como referencia oficial de identidad visual.
+
+Analiza los documentos hospitalarios como referencias de estructura, profundidad, presentación, modelos de datos, consultas SQL, implementación y evidencias.
+
+No copies literalmente su contenido ni reproduzcas sus posibles errores técnicos.
+
+El proyecto municipal debe ser original, coherente, más completo y mejor sustentado.
+
+## 4. PRECISIÓN OBLIGATORIA COMUNICADA POR EL DOCENTE
+
+El docente indicó verbalmente que CouchDB no será utilizado en el proyecto final.
+
+Esta precisión posterior deberá prevalecer sobre las menciones de CouchDB contenidas en el documento original.
+
+Excluir completamente este motor del diseño académico, arquitectura, modelos, scripts, dependencias, código fuente, módulos, configuraciones, pruebas, diagramas, despliegue, PowerPoint, evidencias y demostración final.
+
+Los motores considerados serán exclusivamente:
+
+| Motor | Nivel de implementación | Finalidad |
+|---|---|---|
+| PostgreSQL | Implementación funcional obligatoria | Gestión transaccional municipal |
+| Oracle Database | Implementación funcional obligatoria | Modelo relacional equivalente y consultas avanzadas |
+| MongoDB | Implementación funcional obligatoria | Información documental y semiestructurada |
+| Apache Cassandra | Investigación y diseño teórico obligatorio | Gestión de grandes volúmenes de eventos y telemetría |
+
+La arquitectura de bases de datos distribuidas será diseñada y explicada técnicamente, sin requerir necesariamente una implementación física.
+
+Cassandra no requiere implementación física, conforme a las instrucciones oficiales.
+
+Registrar la exclusión de CouchDB como precisión verbal del docente comunicada por el estudiante, sin inventar documentación escrita que la respalde.
+
+## 5. INSTRUCCIONES GENERALES OBLIGATORIAS
+
+- Cumplir estrictamente todos los requisitos vigentes del proyecto final.
+- Mantener la estructura oficial de los siete capítulos.
+- Superar los requisitos mínimos cuando ello aporte valor técnico.
+- Incorporar obligatoriamente seis tesis como mínimo del repositorio institucional de la UTP.
+- No eliminar requisitos obligatorios, salvo la exclusión expresamente indicada por el docente.
+- No inventar referencias bibliográficas, tesis, autores, enlaces, estadísticas ni resultados.
+- No presentar capturas ficticias como evidencias reales.
+- No afirmar que una consulta, procedimiento, prueba o despliegue funciona si no se ha ejecutado.
+- Diferenciar claramente lo diseñado, implementado, probado y pendiente.
+- Mantener los mismos nombres de tablas, atributos, colecciones, entidades y módulos en todo el proyecto.
+- Garantizar la coherencia entre informe, scripts, diagramas, diapositivas y sistema web.
+- Utilizar exclusivamente datos sintéticos.
+- No utilizar información personal real ni credenciales de entidades públicas.
+- Desarrollar una solución funcional, escalable, segura y mantenible.
+- Verificar la compatibilidad tecnológica mediante documentación oficial.
+- Evitar funcionalidades innecesarias que comprometan el cumplimiento de la rúbrica.
+- Priorizar calidad, estabilidad y demostración efectiva sobre cantidad de páginas o funcionalidades.
+- No considerar finalizado un requisito que carezca de evidencias suficientes.
+- No imponer Vercel ni otro proveedor específico: seleccionar la combinación gratuita más viable para el proyecto.
+- No exigir dominios propios, licencias comerciales ni servidores costosos; emplear URLs gratuitas del proveedor y HTTPS incluido.
+- No activar suscripciones, recargas automáticas ni recursos facturables sin autorización expresa.
+- Validar la conexión remota de PostgreSQL, Oracle y MongoDB desde el backend candidato antes de cerrar el diseño o desarrollar todos los módulos.
+
+## 6. ORGANIZACIÓN DEL PROYECTO EN DOS ETAPAS
+
+### ETAPA I. DESARROLLO ACADÉMICO Y DISEÑO TÉCNICO
+
+Comprende:
+
+- Análisis completo de las instrucciones.
+- Investigación bibliográfica.
+- Búsqueda y verificación de seis tesis como mínimo del repositorio UTP.
+- Desarrollo del informe académico.
+- Diseño de la municipalidad ficticia.
+- Análisis de la problemática.
+- Definición de requerimientos.
+- Diseño de las bases de datos.
+- Modelamiento relacional y no relacional.
+- Arquitectura multimotor.
+- Diseño de bases de datos distribuidas.
+- Elaboración de diagramas técnicos.
+- Preparación de scripts iniciales.
+- Diseño funcional y visual.
+- Matriz de trazabilidad de la rúbrica.
+- Plan de implementación y pruebas.
+- Preparación preliminar de las diapositivas.
+- Estudio de viabilidad del despliegue académico gratuito, matriz comparativa de proveedores, presupuesto y prueba temprana de conectividad cuando existan cuentas disponibles. Si no hay acceso, dejar la prueba pendiente y no declarar la arquitectura validada.
+
+### ETAPA II. IMPLEMENTACIÓN Y DESPLIEGUE
+
+Comprende:
+
+- Creación del proyecto en Visual Studio Code.
+- Implementación de PostgreSQL.
+- Implementación de Oracle.
+- Implementación de MongoDB.
+- Desarrollo del frontend.
+- Desarrollo del backend y API.
+- Integración real de los tres motores.
+- Autenticación y autorización.
+- Implementación de módulos municipales.
+- Ejecución de pruebas.
+- Generación de evidencias reales.
+- Publicación en GitHub.
+- Despliegue de la aplicación en la nube.
+- Verificación integral del sistema desplegado.
+- Actualización final del informe.
+- Elaboración definitiva del PowerPoint.
+- Preparación de la sustentación.
+
+La etapa académica deberá diseñarse considerando desde el inicio que todo lo propuesto, salvo los componentes expresamente teóricos, debe poder implementarse posteriormente.
+
+No diseñar un sistema imposible de ejecutar o desplegar con los recursos disponibles. El diseño debe ajustarse a las cuotas gratuitas y privilegios disponibles sin omitir los requisitos oficiales de bases de datos. Si un servicio gestionado restringe una operación administrativa, preparar su demostración reproducible en la edición gratuita local correspondiente y documentar qué parte se ejecuta en la nube y qué parte localmente; las tres conexiones funcionales de la web deben seguir siendo remotas.
+
+---
+
+# ETAPA I. DESARROLLO DEL INFORME ACADÉMICO
+
+## 7. ESTRUCTURA DEL INFORME FINAL
+
+Genera un documento Word profesional, editable, listo para revisión e impresión, con la siguiente estructura:
+
+- Portada institucional UTP.
+- Identidad visual de MUNINEXUS.
+- Índice general automático.
+- Índice de tablas.
+- Índice de figuras.
+- Resumen.
+- Palabras clave.
+- Abstract.
+- Keywords.
+- Introducción.
+- Capítulo I. Análisis del negocio.
+- Capítulo II. Diseño de base de datos relacional.
+- Capítulo III. Implementación de consultas avanzadas.
+- Capítulo IV. Base de datos distribuida.
+- Capítulo V. Implementación NoSQL.
+- Capítulo VI. Análisis de datos.
+- Capítulo VII. Conclusiones.
+- Referencias bibliográficas.
+- Anexos.
+
+Respeta exactamente la numeración y los títulos principales establecidos en el documento oficial.
+
+Las secciones adicionales deberán complementar, nunca reemplazar, los capítulos obligatorios.
+
+## 8. CAPÍTULO I. ANÁLISIS DEL NEGOCIO
+
+### 1.1 Descripción de la organización
+
+Desarrollar integralmente la Municipalidad Distrital de Nova Esperanza.
+
+Incluir:
+
+- Descripción institucional.
+- Contexto municipal peruano.
+- Misión.
+- Visión.
+- Valores institucionales.
+- Objetivos institucionales.
+- Población ficticia atendida.
+- Estructura organizacional.
+- Organigrama.
+- Sede central.
+- Sedes desconcentradas.
+- Gerencias y subgerencias involucradas.
+- Servicios municipales.
+- Procesos actuales.
+- Recursos tecnológicos.
+- Alcance del sistema MUNINEXUS.
+
+Identificar explícitamente todos los datos institucionales como supuestos de un escenario académico.
+
+### 1.2 Problemática identificada
+
+Desarrollar una problemática municipal realista que considere:
+
+- Información dispersa en archivos Excel.
+- Registros manuales.
+- Duplicidad de información.
+- Solicitudes ciudadanas sin seguimiento.
+- Demoras en la atención.
+- Deficiente coordinación entre sedes.
+- Falta de trazabilidad.
+- Dificultades en la generación de reportes.
+- Ausencia de indicadores de gestión.
+- Limitaciones en la seguridad de la información.
+- Falta de interoperabilidad.
+- Deficiencias en el control de servicios municipales.
+
+Incluir:
+
+- Tabla de problemas, causas, consecuencias y soluciones.
+- Diagrama de Ishikawa.
+- Árbol de problemas.
+- Análisis de procesos AS-IS.
+- Propuesta de procesos TO-BE.
+- Diagrama de flujo de atención ciudadana.
+- Sustento académico mediante tesis UTP relacionadas con la problemática.
+
+No presentar estadísticas ficticias como resultados de una investigación real.
+
+### 1.3 Objetivos del sistema
+
+Desarrollar:
+
+- Un objetivo general.
+- Entre seis y ocho objetivos específicos.
+- Indicadores de cumplimiento.
+- Resultados esperados.
+- Alcance.
+- Limitaciones.
+
+Los objetivos deben ser coherentes, medibles y verificables mediante la implementación.
+
+### 1.4 Requerimientos funcionales
+
+Elaborar como mínimo 25 requerimientos funcionales coherentes con los módulos implementables.
+
+Cada requerimiento deberá contener:
+
+- Código.
+- Nombre.
+- Descripción.
+- Actor.
+- Prioridad.
+- Módulo.
+- Motor de base de datos relacionado.
+- Criterio de aceptación.
+
+### 1.5 Requerimientos no funcionales
+
+Desarrollar como mínimo 15 requerimientos no funcionales relacionados con rendimiento, seguridad, disponibilidad, escalabilidad, accesibilidad, usabilidad, compatibilidad, diseño responsive, mantenibilidad, integridad, concurrencia, recuperación de datos, portabilidad, auditoría y protección de información.
+
+Diferenciar las metas propuestas de los resultados efectivamente medidos.
+
+### 1.6 Justificación de la selección de motores de base de datos
+
+Justificar técnica y académicamente la utilización de:
+
+- PostgreSQL.
+- Oracle Database.
+- MongoDB.
+- Apache Cassandra.
+
+Incluir una matriz comparativa con tipo de motor, modelo de datos, arquitectura, consistencia, escalabilidad, rendimiento, seguridad, ventajas, limitaciones, caso de uso municipal, nivel de implementación y justificación de selección.
+
+No atribuir características universales a todos los motores NoSQL.
+
+## 9. CAPÍTULO II. DISEÑO DE BASE DE DATOS RELACIONAL
+
+Diseñar e implementar el mismo núcleo funcional relacional en PostgreSQL y Oracle.
+
+### Diseño conceptual
+
+- Identificación de entidades.
+- Atributos.
+- Claves primarias.
+- Claves foráneas.
+- Cardinalidades.
+- Relaciones.
+- Reglas de negocio.
+- Modelo entidad-relación con notación Crow's Foot.
+
+### Diseño lógico
+
+- Modelo relacional.
+- Esquema relacional completo.
+- Dependencias funcionales.
+- Integridad referencial.
+- Normalización hasta tercera forma normal.
+- Evaluación de formas normales adicionales cuando corresponda.
+
+Demostrar la normalización mediante ejemplos del escenario municipal.
+
+### Diseño físico
+
+- Tipos de datos adecuados para cada motor.
+- Restricciones.
+- Índices.
+- Secuencias o columnas de identidad.
+- Estrategias de almacenamiento.
+- Vistas.
+- Procedimientos almacenados.
+- Seguridad.
+- Usuarios y roles.
+
+### Diccionario de datos
+
+Elaborar un diccionario detallado que contenga tabla, campo, descripción, tipo de dato PostgreSQL, tipo de dato Oracle, longitud, clave primaria, clave foránea, nulabilidad, valor predeterminado, restricciones y ejemplo de dato.
+
+Diseñar aproximadamente entre 20 y 30 tablas, siempre que tengan una finalidad funcional justificada.
+
+Considerar entidades como:
+
+- Ciudadanos.
+- Usuarios.
+- Roles.
+- Permisos.
+- Sedes.
+- Gerencias.
+- Áreas.
+- Trabajadores.
+- Categorías de servicios.
+- Servicios municipales.
+- Solicitudes.
+- Estados de solicitudes.
+- Historial de solicitudes.
+- Asignaciones.
+- Atenciones.
+- Incidencias.
+- Inspecciones.
+- Conceptos de pago.
+- Pagos simulados.
+- Detalles de pagos.
+- Citas.
+- Encuestas de satisfacción.
+- Notificaciones.
+- Auditoría.
+- Metadatos documentales.
+
+Evaluar cuáles corresponden al modelo relacional y cuáles conviene almacenar en MongoDB.
+
+Definir una única fuente de verdad para cada tipo de información y evitar duplicaciones inconsistentes.
+
+### Implementación PostgreSQL
+
+Utilizar como nombre de referencia de la base de datos: `muninexus_db`.
+
+Generar scripts completos de:
+
+- Creación de base de datos y esquema.
+- Creación de tablas.
+- DDL.
+- DML.
+- Restricciones.
+- Claves.
+- Índices.
+- Vistas.
+- Funciones.
+- Procedimientos almacenados.
+- Triggers cuando estén justificados.
+- Usuarios.
+- Roles.
+- Permisos.
+- Backup.
+- Restauración.
+- Datos de prueba.
+
+### Implementación Oracle
+
+Utilizar como nombre de referencia del esquema: `MUNINEXUS`.
+
+Generar scripts equivalentes compatibles con la versión seleccionada de Oracle Database.
+
+Incluir:
+
+- Esquemas y usuarios.
+- Tablas.
+- Restricciones.
+- Índices.
+- Vistas.
+- Funciones.
+- Procedimientos PL/SQL.
+- Secuencias o columnas de identidad.
+- Triggers cuando corresponda.
+- Roles.
+- Privilegios.
+- Datos de prueba.
+- Backup y recuperación según las capacidades de la edición utilizada.
+
+No copiar directamente la sintaxis PostgreSQL a Oracle.
+
+Preparar una tabla comparativa de diferencias de sintaxis y comportamiento entre PostgreSQL, Oracle y, como complemento del sílabo, SQL Server.
+
+No es necesario implementar SQL Server.
+
+## 10. CAPÍTULO III. IMPLEMENTACIÓN DE CONSULTAS AVANZADAS
+
+Superar de manera justificada los requisitos mínimos del docente.
+
+### PostgreSQL
+
+| Elemento | Mínimo solicitado | Meta MUNINEXUS |
+|---|---:|---:|
+| Consultas JOIN | 10 | 15 |
+| Subconsultas | 5 | 8 |
+| Vistas | 3 | 5 |
+| Procedimientos almacenados | 2 | 4 |
+
+Incluir adicionalmente:
+
+- 4 funciones.
+- 3 triggers justificados.
+- Administración de usuarios y roles.
+- Transacciones.
+- Consultas con CTE.
+- Funciones de ventana.
+- Consultas de agregación.
+- Optimización mediante índices.
+- EXPLAIN y EXPLAIN ANALYZE.
+
+### Oracle
+
+| Elemento | Mínimo solicitado | Meta MUNINEXUS |
+|---|---:|---:|
+| Consultas JOIN | 10 | 15 |
+| Funciones | 5 | 8 |
+| Procedimientos almacenados | 2 | 4 |
+| Gestión de usuarios | Obligatoria | Implementación completa |
+
+Incluir adicionalmente:
+
+- 5 subconsultas.
+- 5 vistas.
+- 3 triggers justificados.
+- Administración de usuarios y roles.
+- Transacciones.
+- Manejo de excepciones PL/SQL.
+- Consultas de agregación.
+- Evaluación de planes de ejecución.
+
+Cada consulta deberá incluir:
+
+1. Código identificador.
+2. Nombre de la consulta.
+3. Necesidad municipal que resuelve.
+4. Objetivo.
+5. Tablas involucradas.
+6. Código SQL completo.
+7. Explicación técnica.
+8. Resultado esperado.
+9. Resultado real después de ejecutar.
+10. Evidencia de ejecución.
+11. Interpretación del resultado.
+12. Aplicación dentro del sistema web, cuando corresponda.
+
+Las consultas deben resolver necesidades reales del escenario municipal y no limitarse a ejemplos repetitivos.
+
+## 11. CAPÍTULO IV. BASE DE DATOS DISTRIBUIDA
+
+Diseñar una arquitectura distribuida para cuatro sedes ficticias:
+
+- Sede municipal central.
+- Sede desconcentrada norte.
+- Sede desconcentrada sur.
+- Sede desconcentrada este.
+
+Desarrollar:
+
+- Arquitectura general.
+- Distribución geográfica lógica.
+- Distribución de datos.
+- Fragmentación horizontal.
+- Fragmentación vertical.
+- Fragmentación mixta como complemento.
+- Replicación.
+- Transparencia de distribución.
+- Reconstrucción de información.
+- Procesamiento de consultas distribuidas.
+- Descomposición.
+- Localización.
+- Optimización.
+- Control de concurrencia.
+- Transacciones distribuidas.
+- Escenario de fallo de una sede.
+- Estrategia de recuperación.
+- Ventajas y limitaciones.
+
+Para la fragmentación demostrar completitud, reconstrucción y disyunción cuando corresponda.
+
+Incluir ejemplos de consultas para reconstruir la información fragmentada.
+
+Desarrollar un escenario de concurrencia en el cual dos trabajadores intentan atender simultáneamente una misma solicitud municipal.
+
+Explicar cómo se evita una doble atención o modificación inconsistente mediante controles transaccionales.
+
+El documento oficial no exige implementar físicamente una arquitectura distribuida. Identificar este componente como diseño teórico, salvo que se realice una implementación adicional comprobable.
+
+## 12. CAPÍTULO V. IMPLEMENTACIÓN NoSQL
+
+### 5.1 MongoDB
+
+Utilizar como nombre de referencia de la base de datos: `muninexus_db`.
+
+Implementar una base de datos documental para información municipal que requiera flexibilidad de estructura.
+
+Considerar colecciones para:
+
+- Incidencias ciudadanas.
+- Fichas de inspecciones municipales.
+- Formularios de campo.
+- Encuestas de satisfacción.
+- Eventos de auditoría.
+- Observaciones operativas.
+- Notificaciones.
+- Metadatos de evidencias.
+- Historial documental.
+
+Desarrollar:
+
+- Diseño documental.
+- Creación de base de datos.
+- Creación de colecciones.
+- Documentos JSON y representación BSON.
+- Documentos embebidos.
+- Referencias.
+- Validación de esquema.
+- Inserciones.
+- Consultas.
+- Actualizaciones.
+- Eliminaciones controladas.
+- Índices.
+- Aggregation Pipeline.
+- Administración de usuarios.
+- Seguridad.
+- Backup.
+- Restauración.
+
+Implementar como mínimo:
+
+- 5 colecciones justificadas.
+- 15 consultas documentales.
+- 5 operaciones de actualización.
+- 5 consultas de agregación.
+- 5 índices útiles.
+- Ejemplos de eliminación sobre datos de prueba.
+
+Explicar cada operación e incluir evidencias reales.
+
+Diseñar las colecciones según los patrones de acceso del sistema.
+
+MongoDB deberá estar conectado realmente con los módulos web correspondientes.
+
+### 5.2 Apache Cassandra
+
+Utilizar como nombre de referencia del keyspace teórico: `muninexus`.
+
+Desarrollar todos los puntos solicitados por el docente.
+
+**Introducción:**
+
+- Definición de Apache Cassandra.
+- Historia y origen.
+- Empresas que utilizan Cassandra, con fuentes verificables.
+- Importancia para grandes volúmenes de datos.
+
+**Arquitectura:**
+
+- Modelo distribuido.
+- Nodos.
+- Clústeres.
+- Replicación.
+- Particionamiento.
+- Tolerancia a fallos.
+
+**Modelo de datos:**
+
+- Keyspace.
+- Tablas.
+- Filas y columnas.
+- Clave primaria.
+- Clave de partición.
+- Clustering key.
+
+**Características principales:**
+
+- Alta disponibilidad.
+- Escalabilidad horizontal.
+- Rendimiento.
+- Ausencia de punto único de falla bajo una configuración adecuada.
+- Replicación automática según configuración.
+- Consistencia configurable.
+- Ventajas y limitaciones.
+
+**Aplicación municipal:**
+
+- Monitoreo masivo de eventos.
+- Telemetría de vehículos recolectores.
+- Registro histórico de sensores ambientales.
+- Monitoreo de servicios municipales.
+- Procesamiento de grandes volúmenes de eventos operativos.
+
+**Ejemplos teóricos de CQL:**
+
+- CREATE KEYSPACE.
+- CREATE TABLE.
+- INSERT.
+- UPDATE.
+- DELETE.
+- SELECT.
+
+Explicar cómo Cassandra podría beneficiar a MUNINEXUS y en qué escenarios sería preferible frente a una base de datos relacional.
+
+Diseñar modelos orientados a consultas, claves de partición y estrategias para evitar particiones excesivamente grandes.
+
+La implementación física de Cassandra será opcional, debido a que el documento oficial solicita una investigación teórica.
+
+No presentar Cassandra como un motor operativo si solamente se ha realizado su diseño conceptual.
+
+## 13. CAPÍTULO VI. ANÁLISIS DE DATOS
+
+Implementar análisis descriptivo mediante exportación de datos sintéticos realmente almacenados en PostgreSQL o MongoDB.
+
+Generar:
+
+- Dataset CSV.
+- Archivo Excel profesional.
+- Tablas dinámicas.
+- Gráficos estadísticos.
+- Dashboard web.
+- Indicadores.
+- Interpretación de resultados.
+- Conclusiones.
+
+Adaptar los indicadores comerciales solicitados por el docente al contexto municipal:
+
+| Indicador original | Indicador municipal |
+|---|---|
+| Ventas mensuales | Recaudación mensual simulada por servicios |
+| Clientes frecuentes | Ciudadanos usuarios recurrentes |
+| Productos más vendidos | Conceptos de pago o trámites más solicitados |
+| Servicios más utilizados | Ranking de servicios municipales |
+
+Incluir adicionalmente:
+
+- Solicitudes mensuales.
+- Solicitudes pendientes.
+- Solicitudes atendidas.
+- Solicitudes rechazadas.
+- Tiempo promedio de atención.
+- Cumplimiento de plazos.
+- Atención por sede.
+- Atención por gerencia.
+- Atención por trabajador.
+- Incidencias por categoría.
+- Recaudación simulada.
+- Satisfacción ciudadana.
+- Productividad operativa.
+- Inspecciones realizadas.
+
+Cada indicador deberá tener nombre, objetivo, fórmula, fuente de datos, consulta SQL o NoSQL, unidad de medida, periodicidad e interpretación.
+
+Utilizar los mismos datos para las consultas, gráficos, dashboard y conclusiones.
+
+No inventar resultados estadísticos.
+
+Explicar que el análisis descriptivo sustituye la implementación avanzada de Hadoop, conforme a las instrucciones oficiales.
+
+Incluir una breve relación conceptual con HDFS y MapReduce para complementar el sílabo, sin convertir Hadoop en un requisito obligatorio de implementación.
+
+## 14. CAPÍTULO VII. CONCLUSIONES
+
+### 7.1 Conclusiones técnicas
+
+Relacionadas directamente con los objetivos, resultados y evidencias de implementación.
+
+### 7.2 Lecciones aprendidas
+
+Considerar:
+
+- Modelamiento relacional.
+- Normalización.
+- SQL avanzado.
+- PL/SQL.
+- Bases de datos distribuidas.
+- MongoDB.
+- Cassandra.
+- Integración multimotor.
+- Despliegue en la nube.
+- Seguridad.
+- Análisis de datos.
+
+### 7.3 Recomendaciones
+
+Presentar recomendaciones técnicas, operativas y académicas.
+
+No utilizar conclusiones genéricas ni afirmar mejoras de rendimiento que no hayan sido medidas.
+
+Relacionar las conclusiones con los objetivos específicos y los resultados obtenidos.
+
+## 15. DIAGRAMAS Y MODELOS OBLIGATORIOS
+
+Generar diagramas profesionales, legibles, editables y con máxima calidad gráfica:
+
+1. Organigrama municipal.
+2. Árbol de problemas.
+3. Diagrama de Ishikawa.
+4. Procesos AS-IS.
+5. Procesos TO-BE.
+6. Diagrama de casos de uso.
+7. Modelo entidad-relación.
+8. Modelo relacional.
+9. Modelo físico PostgreSQL.
+10. Modelo físico Oracle.
+11. Modelo documental MongoDB.
+12. Modelo conceptual Cassandra.
+13. Arquitectura multimotor.
+14. Arquitectura distribuida.
+15. Fragmentación horizontal.
+16. Fragmentación vertical.
+17. Diagramas de secuencia de procesos principales.
+18. Arquitectura de componentes.
+19. Arquitectura de despliegue en la nube.
+20. Flujo de autenticación.
+21. Flujo de atención ciudadana.
+
+Entregar los diagramas en formatos editables cuando sea posible y exportarlos en SVG o PNG de alta resolución.
+
+Mantener coherencia con la identidad visual de MUNINEXUS, sin comprometer la legibilidad académica.
+
+No utilizar diagramas borrosos, textos superpuestos ni elementos cortados.
+
+## 16. FORMATO ACADÉMICO APA 7
+
+El informe deberá mantener rigurosamente las normas APA 7, salvo disposiciones institucionales expresas.
+
+Aplicar:
+
+- Márgenes de 2.54 cm.
+- Times New Roman de 12 puntos como fuente principal.
+- Interlineado doble en el texto académico.
+- Sangría de primera línea de 1.27 cm, cuando corresponda.
+- Alineación a la izquierda.
+- Numeración de páginas.
+- Jerarquía correcta de encabezados.
+- Citas narrativas y parentéticas.
+- Tablas numeradas.
+- Figuras numeradas.
+- Títulos y notas conforme a APA 7.
+- Referencias en orden alfabético.
+- Sangría francesa de 1.27 cm.
+- Enlaces y DOI verificables cuando correspondan.
+
+Conservar la numeración de capítulos exigida por el docente como adaptación institucional.
+
+Utilizar páginas horizontales mediante saltos de sección cuando los diagramas, diccionarios de datos o tablas extensas lo requieran.
+
+Evitar:
+
+- Tablas divididas incorrectamente.
+- Encabezados aislados al final de páginas.
+- Páginas vacías innecesarias.
+- Capturas ilegibles.
+- Código cortado.
+- Errores ortográficos.
+- Espacios excesivos.
+- Índices desactualizados.
+- Imágenes pixeladas.
+- Tablas con dimensiones inadecuadas.
+
+El documento debe ser editable y estar listo para imprimir.
+
+## 17. REDACCIÓN ACADÉMICA
+
+Redactar con un estilo natural, técnico y académico, correspondiente a un estudiante universitario de Ingeniería de Sistemas de la UTP que comprende y puede sustentar su proyecto.
+
+La redacción deberá ser clara, coherente, original, profesional, fundamentada, directa, consistente y comprensible durante una exposición.
+
+Evitar frases genéricas, afirmaciones exageradas, repeticiones innecesarias, redacción mecánica y tecnicismos que no se expliquen.
+
+No inventar experiencias personales, entrevistas, investigaciones de campo ni resultados de pruebas.
+
+El informe deberá demostrar comprensión de los fundamentos teóricos y su aplicación al proyecto municipal.
+
+## 18. INVESTIGACIÓN BIBLIOGRÁFICA OBLIGATORIA
+
+### 18.1 Libros académicos adjuntos
+
+Utilizar obligatoriamente los cuatro libros proporcionados:
+
+1. Bases de datos, diseño, implementación y administración.
+2. Fundamentos de Sistemas de Bases de Datos.
+3. Fundamentos de Bases de Datos, sexta edición.
+4. Introducción a las bases de datos NoSQL usando MongoDB.
+
+Consultar sus páginas de identificación bibliográfica para verificar autores, año, edición, título, editorial y traductor, cuando corresponda.
+
+Utilizar los libros como fundamento del diseño relacional, normalización, consultas, transacciones, bases de datos distribuidas y bases de datos NoSQL.
+
+### 18.2 Tesis obligatorias del repositorio institucional de la UTP
+
+Es un requisito obligatorio, indispensable y no negociable incorporar un mínimo de seis tesis académicas diferentes pertenecientes al repositorio institucional de la Universidad Tecnológica del Perú.
+
+Repositorio oficial:
+
+https://repositorio.utp.edu.pe/
+
+Las seis tesis son adicionales a los cuatro libros proporcionados y a la documentación técnica oficial.
+
+No sustituir ninguna de las seis tesis obligatorias por:
+
+- Artículos periodísticos.
+- Blogs.
+- Páginas comerciales.
+- Documentación técnica.
+- Tesis de otras universidades.
+- Publicaciones sin autor identificado.
+- Referencias generadas automáticamente que no puedan verificarse.
+
+Las tesis deberán estar directamente relacionadas con uno o varios de los siguientes temas:
+
+- Sistemas web para municipalidades.
+- Gobierno digital.
+- Gobierno electrónico.
+- Gestión de servicios municipales.
+- Atención ciudadana.
+- Gestión de trámites administrativos.
+- Seguimiento de solicitudes.
+- Transformación digital en entidades públicas.
+- Automatización de procesos municipales.
+- Gestión documental.
+- Sistemas de información.
+- Bases de datos.
+- Inteligencia de negocios aplicada a entidades públicas.
+- Indicadores de gestión municipal.
+
+Priorizar tesis que guarden una relación directa con el problema, los objetivos o la solución propuesta.
+
+Preferir investigaciones del periodo 2021-2026, sin descartar estudios anteriores que resulten directamente pertinentes.
+
+Priorizar que varias tesis aborden específicamente el contexto municipal o la administración pública peruana.
+
+### 18.3 Procedimiento de búsqueda y verificación
+
+Para cada tesis seleccionada:
+
+1. Buscarla en el repositorio institucional oficial de la UTP.
+2. Confirmar su existencia real.
+3. Abrir su ficha institucional.
+4. Verificar autores.
+5. Verificar año de publicación.
+6. Verificar título completo.
+7. Verificar universidad.
+8. Verificar tipo de trabajo académico y grado o título correspondiente.
+9. Verificar el enlace permanente.
+10. Consultar el resumen.
+11. Revisar el texto completo y las secciones pertinentes.
+12. Identificar objetivos, metodología y resultados relevantes.
+13. Determinar su relación con MUNINEXUS.
+14. Incorporarla como sustento dentro del informe.
+15. Elaborar su referencia conforme a APA 7.
+
+No utilizar una tesis cuya existencia, procedencia o contenido no pueda verificarse suficientemente.
+
+Si una tesis no está disponible o no guarda relación directa con el proyecto, reemplazarla por otra tesis verificable de la UTP.
+
+La investigación bibliográfica no se considerará completa mientras no se hayan identificado y verificado al menos seis tesis pertinentes.
+
+Si existe una limitación de acceso al repositorio o al texto completo, informar expresamente qué pudo verificarse y qué permanece pendiente, sin inventar contenido.
+
+### 18.4 Matriz de análisis bibliográfico
+
+Generar una matriz académica con:
+
+- Número.
+- Autor o autores.
+- Año.
+- Título de la tesis.
+- Universidad.
+- Objetivo de investigación.
+- Metodología.
+- Tecnologías utilizadas.
+- Principales resultados.
+- Aporte al proyecto MUNINEXUS.
+- Capítulo o sección donde será citada.
+- Enlace institucional.
+- Estado de verificación.
+- Referencia APA 7.
+
+La matriz deberá contener como mínimo seis tesis verificadas de la UTP.
+
+### 18.5 Incorporación de las tesis en el informe
+
+No limitarse a colocar las tesis en la lista de referencias.
+
+Cada una de las seis tesis deberá ser utilizada efectivamente dentro del contenido académico mediante citas narrativas o parentéticas.
+
+Distribuir sus aportes de manera coherente en:
+
+- Introducción.
+- Descripción de la problemática.
+- Antecedentes académicos.
+- Justificación del proyecto.
+- Diseño de la solución.
+- Gestión de información.
+- Automatización de procesos.
+- Seguridad.
+- Análisis de datos.
+- Discusión o interpretación de resultados, cuando corresponda.
+
+Incorporar una subsección de antecedentes académicos dentro de la introducción o del Capítulo I, sin alterar los apartados oficiales.
+
+Para cada antecedente explicar qué investigó el autor, qué problema abordó, qué metodología utilizó, qué resultados obtuvo y cómo contribuye a MUNINEXUS.
+
+No inventar porcentajes, resultados ni conclusiones de los autores.
+
+Parafrasear correctamente y respetar la propiedad intelectual.
+
+### 18.6 Referencias bibliográficas en APA 7
+
+Utilizar la estructura correspondiente a cada tesis según su tipo de trabajo académico.
+
+Modelo general:
+
+Apellido, A. A. (Año). *Título de la tesis* [Descripción del tipo de tesis, Universidad Tecnológica del Perú]. Repositorio Institucional de la Universidad Tecnológica del Perú. URL
+
+Para trabajos con dos autores, incluir a ambos conforme a las reglas APA 7.
+
+Verificar correspondencia entre citas y referencias, cursivas, corchetes, orden alfabético, sangría francesa, autoría, fechas, enlaces permanentes y tipo de trabajo académico.
+
+No utilizar DOI cuando la fuente no disponga de uno.
+
+### 18.7 Documentación técnica oficial complementaria
+
+Utilizar adicionalmente documentación oficial de:
+
+- PostgreSQL.
+- Oracle Database.
+- MongoDB.
+- Apache Cassandra.
+- Next.js.
+- React.
+- Node.js.
+- TypeScript.
+- GitHub.
+- Vercel.
+- Docker.
+- Proveedor de infraestructura seleccionado.
+
+Seleccionar únicamente documentación pertinente al desarrollo.
+
+### 18.8 Cantidad mínima de fuentes
+
+| Tipo de fuente | Cantidad mínima |
+|---|---:|
+| Tesis verificadas del repositorio UTP | 6 |
+| Libros académicos adjuntos | 4 |
+| Documentación oficial de los cuatro motores estudiados | 4 |
+| TOTAL MÍNIMO INICIAL | 14 |
+
+Agregar las fuentes oficiales de tecnologías web, despliegue y seguridad que sean necesarias.
+
+No considerar cumplido el requisito bibliográfico si existen seis tesis en las referencias, pero estas no han sido utilizadas y citadas efectivamente en el informe.
+
+### 18.9 Auditoría bibliográfica final
+
+Antes de entregar el informe:
+
+- Verificar nuevamente los seis enlaces institucionales.
+- Confirmar que las seis tesis pertenecen a la UTP.
+- Confirmar que son seis trabajos académicos distintos.
+- Confirmar su pertinencia con el proyecto.
+- Revisar que todas estén citadas dentro del documento.
+- Revisar que no existan referencias inventadas.
+- Revisar que no existan citas sin referencia.
+- Revisar que no existan referencias sin utilización académica.
+- Verificar el cumplimiento estricto de APA 7.
+
+---
+
+# ETAPA II. IMPLEMENTACIÓN DEL SISTEMA WEB MUNINEXUS
+
+## 19. OBJETIVO DE LA IMPLEMENTACIÓN
+
+Desarrollar una plataforma web municipal espectacular, moderna, completamente funcional, responsive y con persistencia real de información en múltiples motores de bases de datos.
+
+No desarrollar únicamente una maqueta, página informativa o simulación visual.
+
+El sistema deberá permitir registrar, consultar, actualizar, procesar y analizar información municipal de prueba.
+
+Deberá funcionar desde una URL pública durante la sustentación, sin depender exclusivamente de localhost.
+
+## 20. TECNOLOGÍAS PROPUESTAS
+
+### Frontend
+
+- Next.js.
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Componentes UI profesionales.
+- Lucide Icons.
+- Recharts o biblioteca equivalente.
+- Animaciones modernas y moderadas.
+
+### Backend
+
+- Node.js.
+- TypeScript.
+- API REST.
+- Arquitectura modular.
+- Validación de datos.
+- Autenticación segura.
+- Servicios y repositorios independientes para cada motor.
+
+### Bases de datos
+
+- PostgreSQL.
+- Oracle Database.
+- MongoDB.
+- Cassandra exclusivamente como componente teórico obligatorio.
+
+### Herramientas
+
+- Visual Studio Code.
+- Git.
+- GitHub.
+- Docker.
+- Docker Compose.
+- Postman o herramienta equivalente.
+- DBeaver.
+- pgAdmin.
+- Oracle SQL Developer.
+- MongoDB Compass.
+
+Seleccionar versiones estables y compatibles en el momento de la implementación. Preferir herramientas gratuitas, ediciones Community o Free y drivers compatibles con los alojamientos elegidos; no depender de funcionalidades exclusivas de planes comerciales. Para Oracle evaluar node-oracledb en modo Thin, con TLS o mTLS según el servicio, evitando dependencias nativas innecesarias cuando sea compatible.
+
+Si existe una alternativa tecnológica más confiable para integrar Oracle y los demás motores, justificarla antes de modificar la arquitectura.
+
+## 21. ARQUITECTURA DEL SISTEMA
+
+Diseñar una arquitectura por capas:
+
+- Presentación.
+- Aplicación.
+- Dominio.
+- Acceso a datos.
+- Infraestructura.
+- Seguridad.
+- Integración multimotor.
+
+### PostgreSQL
+
+Será la fuente principal de información transaccional.
+
+Gestionará ciudadanos, usuarios, roles, sedes, gerencias, trabajadores, servicios municipales, solicitudes, asignaciones, estados, pagos simulados e historial transaccional.
+
+### Oracle
+
+Implementará un núcleo relacional equivalente y funcionalidades reales de demostración desde el sistema web.
+
+Gestionará el modelo relacional equivalente, consultas avanzadas, funciones, procedimientos almacenados, vistas, reportes, seguridad y administración de usuarios y roles.
+
+### MongoDB
+
+Gestionará incidencias ciudadanas, fichas de inspección, formularios dinámicos, encuestas de satisfacción, observaciones de campo, auditoría documental, notificaciones y metadatos de evidencias.
+
+### Apache Cassandra
+
+Será presentado como propuesta teórica para grandes volúmenes de eventos, monitoreo y telemetría.
+
+Definir:
+
+- Responsabilidad de cada motor.
+- Identificadores compartidos.
+- Consistencia de datos.
+- Flujos de escritura y lectura.
+- Sincronización cuando sea necesaria.
+- Reintentos.
+- Idempotencia.
+- Gestión de errores.
+- Auditoría.
+- Manejo de fallos parciales.
+- Estrategias de recuperación.
+
+No utilizar escrituras simultáneas en diferentes motores sin definir cómo se manejarán posibles inconsistencias.
+
+Evaluar un patrón Outbox y mecanismos de conciliación cuando exista replicación entre PostgreSQL y Oracle.
+
+## 22. MÓDULOS FUNCIONALES DEL SISTEMA
+
+### Módulo 1. Portal municipal público
+
+- Página de inicio.
+- Identidad institucional.
+- Logotipo oficial MUNINEXUS.
+- Carrusel o presentación principal.
+- Catálogo de servicios.
+- Información institucional.
+- Horarios y sedes.
+- Preguntas frecuentes.
+- Acceso al portal ciudadano.
+- Seguimiento seguro de solicitudes.
+- Aviso visible de proyecto académico ficticio.
+
+### Módulo 2. Autenticación
+
+- Inicio de sesión.
+- Registro de ciudadanos.
+- Cierre de sesión.
+- Recuperación de contraseña, si se configura un mecanismo seguro.
+- Validación de formularios.
+- Visualización de contraseña.
+- Gestión de sesiones.
+- Control de accesos.
+
+### Módulo 3. Dashboard gerencial
+
+- Indicadores dinámicos.
+- Gráficos estadísticos.
+- Solicitudes por estado.
+- Solicitudes por sede.
+- Servicios más utilizados.
+- Tiempo promedio de atención.
+- Recaudación simulada.
+- Satisfacción ciudadana.
+- Comparaciones mensuales.
+- Filtros por fechas.
+
+### Módulo 4. Gestión de ciudadanos
+
+- Registro.
+- Consulta.
+- Actualización.
+- Búsqueda.
+- Historial de solicitudes.
+- Historial de atención.
+- Desactivación controlada.
+
+### Módulo 5. Gestión de servicios municipales
+
+Considerar servicios relacionados con:
+
+- Limpieza pública.
+- Gestión ambiental.
+- Parques y jardines.
+- Seguridad ciudadana.
+- Fiscalización municipal.
+- Licencias de funcionamiento.
+- Atención de reclamos.
+- Programas sociales.
+- Mantenimiento de espacios públicos.
+- Orientación tributaria.
+
+### Módulo 6. Solicitudes y trámites
+
+- Registro de solicitudes.
+- Código único.
+- Clasificación.
+- Asignación de responsable.
+- Seguimiento.
+- Cambio de estado.
+- Historial.
+- Observaciones.
+- Plazos.
+- Notificaciones internas.
+- Cierre de atención.
+- Generación de constancia académica en PDF.
+
+### Módulo 7. Incidencias ciudadanas
+
+Integrado realmente con MongoDB.
+
+- Registro de incidencias.
+- Clasificación.
+- Prioridad.
+- Ubicación referencial.
+- Descripción.
+- Evidencias.
+- Seguimiento.
+- Atención.
+- Historial.
+- Estadísticas.
+
+### Módulo 8. Inspecciones municipales
+
+Integrado realmente con MongoDB.
+
+- Programación de inspecciones.
+- Fichas de inspección.
+- Formularios dinámicos.
+- Observaciones.
+- Resultados.
+- Evidencias.
+- Historial documental.
+- Versionado de fichas cuando corresponda.
+- Consulta de documentos.
+
+Diseñar las fichas documentales según el tipo de inspección municipal.
+
+### Módulo 9. Pagos y recaudación simulada
+
+- Conceptos de pago.
+- Registro de pagos de prueba.
+- Historial.
+- Reportes.
+- Comparación mensual.
+- Constancias de pago simuladas.
+
+No procesar dinero real ni emitir documentos que puedan confundirse con comprobantes oficiales.
+
+### Módulo 10. Gestión de sedes y trabajadores
+
+- Registro de sedes.
+- Áreas.
+- Trabajadores.
+- Responsables.
+- Asignaciones.
+- Estado de atención.
+- Productividad.
+
+### Módulo 11. Encuestas de satisfacción
+
+Integrado con MongoDB.
+
+- Registro de respuestas.
+- Calificación de servicios.
+- Comentarios.
+- Indicadores de satisfacción.
+- Resultados por sede.
+- Resultados por servicio.
+
+### Módulo 12. Reportes e inteligencia de negocios
+
+- Filtros dinámicos.
+- Exportación CSV.
+- Exportación Excel.
+- Exportación PDF.
+- Reportes de atención.
+- Reportes de productividad.
+- Reportes de solicitudes.
+- Reportes de recaudación simulada.
+- Reportes de satisfacción.
+
+### Módulo 13. Administración y seguridad
+
+- Usuarios.
+- Roles.
+- Permisos.
+- Activación y desactivación.
+- Catálogos.
+- Auditoría.
+- Parámetros generales.
+
+### Módulo 14. Centro de Bases de Datos MUNINEXUS
+
+Este módulo será una característica diferenciadora del proyecto y estará disponible únicamente para usuarios autorizados.
+
+Implementar un centro de demostración académica con:
+
+- Estado real de conexión a PostgreSQL.
+- Estado real de conexión a Oracle.
+- Estado real de conexión a MongoDB.
+- Información de versiones.
+- Consultas SQL predefinidas.
+- Consultas Oracle predefinidas.
+- Consultas MongoDB predefinidas.
+- Ejecución controlada de vistas.
+- Ejecución controlada de procedimientos.
+- Ejecución controlada de funciones.
+- Resultados en tablas.
+- Tiempo de ejecución medido.
+- Información sobre la base de datos utilizada.
+- Comparación de resultados PostgreSQL y Oracle.
+- Visualización teórica de Cassandra.
+- Visualización de la arquitectura distribuida propuesta.
+
+No habilitar una consola pública de ejecución arbitraria de SQL ni permitir operaciones administrativas destructivas desde la web.
+
+Cada estado de conexión deberá basarse en una comprobación real, no en valores estáticos.
+
+Cassandra deberá mostrarse expresamente como componente teórico, sin simular una conexión inexistente.
+
+## 23. ROLES DEL SISTEMA
+
+Implementar permisos diferenciados para:
+
+**Administrador:** usuarios, roles, configuraciones, catálogos, auditoría, centro de bases de datos y administración general.
+
+**Gerente municipal:** dashboard, reportes, estadísticas e indicadores generales.
+
+**Supervisor:** asignaciones, seguimiento, trabajadores y control de solicitudes.
+
+**Operador municipal:** registro y atención de solicitudes, actualización de información y gestión de servicios autorizados.
+
+**Inspector municipal:** registro y consulta de fichas de inspección y evidencias de campo.
+
+**Ciudadano:** registro de solicitudes, incidencias, seguimiento de sus propios trámites y encuestas de satisfacción.
+
+Aplicar el principio de mínimo privilegio y verificar los permisos tanto en frontend como en backend.
+
+## 24. IDENTIDAD VISUAL OFICIAL Y DISEÑO PREMIUM
+
+### 24.1 Identidad visual de MUNINEXUS
+
+Utilizar obligatoriamente el logotipo adjunto proporcionado por el estudiante como referencia visual oficial.
+
+Conservar sus elementos principales:
+
+- Símbolo tecnológico formado por líneas y nodos interconectados.
+- Representación gráfica de las letras M y N.
+- Nombre MUNINEXUS.
+- Segmento MUNI en blanco en su versión sobre fondo oscuro.
+- Segmento NEXUS en turquesa.
+- Fondo azul marino profundo.
+- Elementos gráficos en turquesa y azul claro.
+- Subtítulo: GESTIÓN MUNICIPAL INTELIGENTE.
+- Eslogan: Conectamos servicios, transformamos ciudades.
+
+No cambiar arbitrariamente el concepto gráfico, nombre, eslogan ni identidad cromática.
+
+### 24.2 Paleta cromática
+
+Utilizar como referencia inicial los siguientes colores, ajustándolos mediante la revisión del logotipo original:
+
+| Elemento | Color de referencia |
+|---|---|
+| Azul marino profundo | #0B1C2E |
+| Turquesa tecnológico | #24CFC7 |
+| Azul claro | #79A9DD |
+| Blanco | #FFFFFF |
+| Azul institucional secundario | #12334D |
+| Gris claro para fondos | #F4F7FA |
+
+Complementar con verde para operaciones satisfactorias, ámbar para advertencias y rojo para errores.
+
+Mantener contraste adecuado y legibilidad.
+
+### 24.3 Recursos gráficos
+
+Preparar, conservando la identidad original:
+
+- Logotipo principal.
+- Versión horizontal.
+- Versión compacta.
+- Isotipo.
+- Favicon.
+- Versión para fondos oscuros.
+- Versión para fondos claros.
+- Versión con fondo transparente.
+- Recursos PNG de alta resolución.
+- Recursos SVG vectoriales, cuando sea técnicamente posible.
+- Identidad gráfica para presentación PowerPoint.
+- Identidad gráfica para reportes PDF.
+- Identidad gráfica para el repositorio GitHub.
+
+No presentar una imagen rasterizada como si fuera un archivo vectorial auténtico.
+
+### 24.4 Diseño de la plataforma
+
+La interfaz de MUNINEXUS deberá parecer una plataforma profesional de gobierno digital.
+
+Incluir:
+
+- Tipografía moderna.
+- Diseño limpio.
+- Tarjetas de indicadores.
+- Sidebar moderno y colapsable.
+- Header profesional.
+- Breadcrumbs.
+- Tablas con filtros.
+- Paginación.
+- Formularios modernos.
+- Modales.
+- Notificaciones visuales.
+- Skeleton loaders.
+- Estados vacíos.
+- Animaciones suaves.
+- Gráficos interactivos.
+- Modo claro y oscuro, si no compromete la estabilidad.
+- Diseño responsive.
+- Imágenes nítidas.
+- Accesibilidad.
+
+El portal público deberá tener una apariencia institucional moderna y el panel administrativo deberá contar con un diseño profesional de nivel empresarial.
+
+Utilizar el logotipo en la página principal, inicio de sesión, sidebar, encabezados institucionales, reportes, constancias, presentación y documentación técnica cuando corresponda.
+
+### 24.5 Verificación visual
+
+Verificar la interfaz en:
+
+- Computadoras de escritorio.
+- Laptops.
+- Tablets.
+- Celulares.
+- Resoluciones de 1920 × 1080 y 1366 × 768.
+- Escalas de visualización de 100 %, 125 % y 150 %.
+
+No permitir superposiciones, elementos cortados ni desplazamiento horizontal innecesario de la página.
+
+Todos los botones visibles deben tener una funcionalidad real.
+
+Mantener una identidad visual consistente entre el portal público, login, dashboards, módulos y reportes.
+
+## 25. DATOS DE PRUEBA
+
+Generar datos sintéticos reproducibles y coherentes.
+
+Meta inicial:
+
+| Elemento | Cantidad |
+|---|---:|
+| Sedes | 4 |
+| Áreas municipales | 8 o más |
+| Trabajadores ficticios | 50 |
+| Ciudadanos ficticios | 500 |
+| Servicios municipales | 30 |
+| Solicitudes | 2,000 |
+| Incidencias | 500 |
+| Inspecciones | 200 |
+| Pagos simulados | 600 |
+| Encuestas | 400 |
+| Eventos de auditoría | 2,000, según las operaciones generadas |
+
+Distribuir los datos en diferentes fechas, categorías, sedes y estados para garantizar gráficos e indicadores significativos.
+
+Utilizar semillas reproducibles y scripts de carga.
+
+Mantener integridad referencial y coherencia cronológica.
+
+Utilizar un conjunto equivalente de datos en PostgreSQL y Oracle para comparar resultados.
+
+No utilizar documentos nacionales de identidad pertenecientes a personas reales.
+
+## 26. SEGURIDAD INFORMÁTICA
+
+Implementar:
+
+- Hash seguro de contraseñas.
+- Autenticación.
+- Autorización basada en roles.
+- Consultas parametrizadas.
+- Prevención de SQL Injection.
+- Prevención de NoSQL Injection.
+- Protección contra XSS.
+- Protección CSRF cuando corresponda.
+- Validación de entradas.
+- Limitación de intentos de acceso.
+- Manejo seguro de sesiones.
+- HTTPS.
+- Variables de entorno.
+- Gestión segura de credenciales.
+- Auditoría.
+- Manejo centralizado de errores.
+- Restricción de archivos adjuntos.
+- Principio de mínimo privilegio.
+
+Las contraseñas y credenciales nunca deberán aparecer en GitHub, código del frontend, capturas públicas, archivos de configuración versionados ni informes académicos.
+
+Entregar un archivo `.env.example` sin secretos reales.
+
+## 27. DESPLIEGUE ACADÉMICO GRATUITO Y FUNCIONAL EN LA NUBE
+
+### 27.1 Condiciones económicas obligatorias
+
+MUNINEXUS es un proyecto educativo, no una plataforma municipal comercial. El objetivo prioritario es desplegar el sistema completo con un costo de S/ 0.00 (US$ 0.00), sin comprar un dominio propio, contratar un VPS de pago ni adquirir licencias comerciales.
+
+- Utilizar planes gratuitos vigentes, software libre, ediciones gratuitas y beneficios académicos legítimos.
+- Vercel es un ejemplo, no una imposición. Evaluar alternativas equivalentes que realmente soporten las tecnologías elegidas.
+- Utilizar el subdominio HTTPS gratuito que asigne el proveedor, sin necesidad de un dominio .com, .pe, .gob.pe u otro dominio adquirido.
+- Evitar pruebas temporales que se conviertan automáticamente en suscripciones de pago. Si se evalúan créditos educativos, identificar su caducidad y un plan de migración antes de agotarlos.
+- Distinguir entre plan gratuito permanente según las condiciones publicadas, cuota mensual gratuita, crédito educativo y prueba temporal. Ninguno constituye una garantía de disponibilidad futura.
+- Verificar si se requiere tarjeta bancaria, retención de verificación, región específica o acreditación de estudiante. No contratar ni actualizar a un plan de pago sin autorización expresa del estudiante.
+- Desactivar recargas automáticas y ampliaciones facturables cuando existan; utilizar límites de gasto y alertas donde se permitan. Las alertas por sí solas no garantizan un límite de facturación.
+- Si no se logra una combinación de costo cero, presentar el bloqueo y alternativas gratuitas antes de proponer cualquier gasto. No sustituir un motor exigido ni rebajar el alcance sin autorización.
+
+### 27.2 Alternativas de proveedores por componente
+
+Evaluar, como candidatos y no como servicios ya contratados o probados:
+
+| Componente | Opción preferente | Alternativa |
+|---|---|---|
+| Frontend Next.js | Vercel Hobby | Netlify Free o Render, según compatibilidad |
+| Backend Node.js / API REST | Render Free Web Service | Vercel Functions con runtime Node.js, o infraestructura OCI Always Free compatible |
+| PostgreSQL | Neon Free | Supabase Free o PostgreSQL en VM gratuita compatible |
+| Oracle Database | OCI Always Free Autonomous AI Database, workload Transaction Processing | Oracle Database Free en una VM gratuita o infraestructura académica remota autorizada, con recursos y arquitectura de CPU compatibles |
+| MongoDB | Atlas Free (M0) | MongoDB Community en infraestructura gratuita remota compatible |
+| Cassandra | Investigación y CQL teórico | No requiere despliegue |
+| Código fuente | GitHub Free | Beneficios adicionales de GitHub Education si el estudiante resulta elegible |
+| Archivos adjuntos | Almacenamiento de objetos gratuito compatible y privado, si se requiere | Archivos sintéticos pequeños con límites explícitos o mecanismo persistente equivalente |
+| URL pública y TLS | Subdominio HTTPS gratuito del proveedor | Otro subdominio gratuito equivalente |
+
+Los nombres de bases de datos y esquemas se mantendrán cuando el proveedor lo permita. Si un servicio impone un nombre de base de datos, utilizar un esquema o configuración equivalente documentada, sin alterar la coherencia del modelo.
+
+### 27.3 Arquitecturas candidatas
+
+**Plan A – Servicios gratuitos administrados (preferente):**
+
+- Frontend: Next.js en Vercel Hobby o Netlify Free.
+- Backend: Node.js en Render Free, con API HTTPS y un pool de conexiones limitado.
+- PostgreSQL: Neon Free.
+- Oracle: OCI Always Free Autonomous AI Database (Transaction Processing).
+- MongoDB: Atlas Free.
+- GitHub: repositorio del proyecto.
+- URL pública: subdominio proporcionado por el alojamiento.
+
+**Plan B – Menos servicios y menor complejidad:**
+
+- Next.js y endpoints API en Vercel Functions con runtime Node.js, no Edge Runtime para drivers que necesiten sockets TCP.
+- PostgreSQL en Neon o Supabase, Oracle en OCI Always Free y MongoDB en Atlas Free.
+- Probar compatibilidad de drivers, TCP/TLS, tiempos máximos de ejecución, memoria, empaquetado y manejo de conexiones serverless. No adoptar este plan si las conexiones de Oracle o los procedimientos requeridos no funcionan.
+
+**Plan C – Infraestructura remota gratuita alternativa:**
+
+- Evaluar una VM OCI Always Free o infraestructura académica remota autorizada, con recursos persistentes suficientes, arquitectura de CPU compatible y condiciones de uso verificadas.
+- Ejecutar el backend y, si es necesario, Oracle Database Free mediante instalación o contenedores compatibles. PostgreSQL y MongoDB podrán continuar en servicios administrados gratuitos.
+- Usar red privada cuando sea posible y publicar únicamente la API mediante HTTPS y un subdominio gratuito compatible. No exponer puertos administrativos de bases de datos a Internet sin controles.
+- No asumir que un servidor gratuito de poca memoria soporta Oracle ni que cualquier imagen de Docker es compatible con ARM o x86. Verificar recursos y licencias antes de elegir.
+
+**Plan de contingencia local:** preparar Docker Compose o instalaciones gratuitas para PostgreSQL, Oracle Database Free y MongoDB Community con los mismos scripts y datos. Servirá para reproducir prácticas, administración y pruebas ante fallos de Internet. No reemplaza el objetivo obligatorio de la web pública con los tres motores remotos. No usar un túnel temporal hacia la laptop como despliegue principal ni afirmar disponibilidad independiente de la computadora si no existe.
+
+### 27.4 Viabilidad técnica obligatoria antes de desarrollar
+
+Consultar documentación oficial vigente y construir una matriz de decisión con: proveedor, plan, URL oficial, fecha de consulta, costo, requisitos de cuenta, región, CPU/RAM, almacenamiento, transferencia, conexiones, duración de funciones, caducidad, suspensión, persistencia, seguridad, restricciones administrativas, respaldo, facilidad de migración y adecuación al curso.
+
+Validar especialmente:
+
+- PostgreSQL: soporte de DDL, DML, vistas, procedimientos, funciones, triggers, transacciones, roles e índices; diferencias entre conexión directa y pooler. Utilizar una conexión administrativa separada de la conexión de aplicación para migraciones. Verificar si CREATE DATABASE, CREATE ROLE o determinadas extensiones están restringidos.
+- Oracle: confirmar disponibilidad real de Always Free, versión, región y permisos; probar creación de esquema/usuarios/roles, tablas, restricciones, vistas, funciones y procedimientos PL/SQL. Preferir node-oracledb Thin con TLS o mTLS/wallet según la configuración admitida; no publicar wallets ni credenciales. Usar una cuenta de aplicación de mínimo privilegio, no ADMIN. Comprobar la ejecución de consultas y procedimientos desde el backend remoto. Si la edición administrada limita operaciones de DBA, demostrarlas adicionalmente en Oracle Database Free local y explicarlo.
+- MongoDB: comprobar compatibilidad del driver, CRUD, validadores, índices, agregaciones, límites del tamaño documental, cuota de almacenamiento y permisos de usuarios. Separar metadatos de archivos grandes.
+- Backend: probar conexiones salientes TCP/TLS hacia los tres motores, tiempo máximo de ejecución, tamaño de bundle, memoria, pooling, reconexión, manejo de arranque en frío y límites de concurrencia.
+- Seguridad: validar IP de salida del backend y listas de acceso; si las IP son dinámicas, elegir una configuración de red y alojamiento compatible. No desactivar la validación TLS ni abrir indiscriminadamente bases de datos. Configurar secretos, CORS, cookies y autorización de forma segura según la arquitectura elegida.
+- Persistencia: no guardar archivos de usuario ni bases de datos en sistemas de archivos efímeros. Definir almacenamiento remoto persistente, límites de archivos y limpieza controlada.
+
+Antes de construir los módulos, implementar una prueba mínima de extremo a extremo desde el backend candidato: SELECT de PostgreSQL, SELECT desde Oracle, ejecución de un procedimiento PL/SQL de prueba y ping/CRUD de MongoDB. Verificar los tres motores desde una URL pública protegida, sin revelar secretos ni detalles internos en respuestas públicas. Si las cuentas no están disponibles durante el diseño, documentar la prueba como pendiente y ejecutarla al inicio de la Etapa II, no al final.
+
+### 27.5 Restricciones conocidas que se deben revisar y mitigar
+
+Como referencia consultada el 3 de diciembre de 2026 (revalidar al implementar):
+
+- Vercel Hobby está orientado al uso personal no comercial y tiene cuotas; comprobar que la modalidad de trabajo académico y repositorio elegido cumple sus condiciones.
+- Render Free puede suspender el backend tras 15 minutos sin tráfico entrante. El arranque en frío puede demorar; verificar el servicio antes de sustentar. No usar su PostgreSQL gratuito temporal como almacenamiento principal sin verificar caducidad y condiciones.
+- Supabase Free puede pausar proyectos por baja actividad durante una semana; Neon también aplica cuotas y mecanismos de suspensión de cómputo según su plan.
+- MongoDB Atlas Free tiene límites de almacenamiento y operaciones, y puede pausar clústeres tras inactividad prolongada. Usar archivos de prueba pequeños y realizar exportaciones lógicas compatibles.
+- OCI Always Free Autonomous AI Database publica 20 GB de almacenamiento y hasta 30 sesiones simultáneas por instancia. Puede detenerse tras 7 días de inactividad y no ofrece restauración a un punto en el tiempo en esta modalidad. Implementar exportación lógica y reconstrucción reproducible con los scripts y datos sintéticos. No utilizar GoldenGate ni funcionalidades empresariales no disponibles en el plan gratuito.
+- Netlify Free aplica límites de créditos; verificar que las compilaciones, funciones y tráfico previstos no agoten la cuota.
+- GitHub Education puede ofrecer beneficios adicionales, previa aprobación y verificación de vigencia; no depender de beneficios no aprobados.
+
+No prometer disponibilidad 24/7 ni un SLA empresarial en planes gratuitos. Ajustar los requerimientos no funcionales del prototipo académico a lo que puede medirse, manteniendo un objetivo verificable de disponibilidad durante la sustentación. No utilizar mecanismos artificiales destinados a evadir las políticas de suspensión o cuotas.
+
+### 27.6 Presupuesto, portabilidad y mantenimiento
+
+Elaborar un presupuesto por componente con costo mensual, inicial y total en dólares y soles; objetivo S/ 0.00. Informar límites, gastos eventuales, vigencia de beneficios y condiciones de facturación. Presentar una comparación de Plan A, B y C. Si hay bloqueo de registro, región o cuota, cambiar de alternativa gratuita antes de comprometer gastos.
+
+Mantener una arquitectura portable mediante variables de entorno, adaptadores por motor, migraciones versionadas, scripts DDL/DML y semillas reproducibles. Evitar dependencias propietarias innecesarias. No realizar respaldos automáticos que generen costos; preparar exportaciones lógicas y pruebas de restauración según las capacidades de cada servicio.
+
+### 27.7 Requisitos de aceptación del despliegue
+
+- Web accesible mediante URL HTTPS pública gratuita, sin comprar dominio.
+- Backend remoto funcionando sin depender de la laptop del estudiante.
+- PostgreSQL, Oracle y MongoDB alojados remotamente y conectados realmente a la aplicación.
+- Pruebas de escritura y lectura persistente en PostgreSQL y MongoDB; consultas, funciones y procedimientos reales en Oracle, incluyendo una operación de prueba controlada cuando corresponda.
+- Centro de Bases de Datos con comprobaciones reales y restringidas a usuarios autorizados.
+- Datos persistentes después de recarga, cierre de sesión y reinicio del backend.
+- Pruebas desde otro dispositivo y otra red, con la computadora de desarrollo apagada cuando el despliegue remoto lo permita.
+- Revisión de estado de servicios, cuotas, backups lógicos, credenciales y arranque en frío 24 horas antes y el día de la sustentación; no presentar una conexión simulada como prueba.
+- Capturas reales de consola del proveedor, plan contratado, URL, conexiones, pruebas y presupuesto.
+- README con pasos de despliegue, reactivación, restauración y alternativa de contingencia.
+
+No utilizar LocalStorage como reemplazo de las bases de datos ni archivos JSON estáticos para simular persistencia. No inventar URLs de despliegue: cualquier nombre como muninexus.vercel.app o equivalente será solo ilustrativo hasta verificar su existencia y disponibilidad.
+
+### 27.8 Documentación oficial de referencia para evaluar proveedores
+
+- Vercel Hobby: https://vercel.com/docs/plans/hobby
+- Vercel Functions: https://vercel.com/docs/functions/limitations
+- Render: https://render.com/docs/free
+- Netlify: https://www.netlify.com/pricing/
+- Neon: https://neon.com/pricing
+- Supabase: https://supabase.com/pricing
+- Oracle Cloud Free Tier: https://www.oracle.com/cloud/free/
+- Oracle Always Free Autonomous AI Database: https://docs.oracle.com/en-us/iaas/autonomous-database-serverless/doc/autonomous-always-free.html
+- Oracle Database Free: https://www.oracle.com/database/free/
+- Driver node-oracledb: https://node-oracledb.readthedocs.io/en/stable/user_guide/connection_handling.html
+- MongoDB Atlas Free: https://www.mongodb.com/docs/atlas/reference/free-shared-limitations/
+- GitHub Education: https://education.github.com/pack
+
+Revisar estas fuentes antes de escoger la infraestructura definitiva. Incorporar a las referencias APA 7 únicamente las fuentes efectivamente utilizadas. Estas fuentes técnicas no sustituyen las seis tesis obligatorias de la UTP.
+
+## 28. REPOSITORIO GITHUB
+
+Utilizar como nombre propuesto del repositorio: `muninexus`.
+
+Generar una estructura profesional similar a la siguiente:
+
+    muninexus/
+        apps/
+            web/
+                public/
+                    branding/
+                    images/
+                    icons/
+            api/
+        packages/
+            shared/
+            ui/
+        database/
+            postgresql/
+            oracle/
+            mongodb/
+            cassandra/
+            seeds/
+        analytics/
+        docs/
+            diagrams/
+            architecture/
+            api/
+            evidence/
+            references/
+            branding/
+        tests/
+        infrastructure/
+        .github/
+            workflows/
+        .env.example
+        .gitignore
+        docker-compose.yml
+        README.md
+        CHANGELOG.md
+
+La carpeta Cassandra contendrá documentación y ejemplos teóricos CQL.
+
+La carpeta branding contendrá los recursos oficiales de identidad visual MUNINEXUS.
+
+Adaptar esta estructura cuando sea necesario.
+
+Incluir:
+
+- README profesional con el logotipo oficial.
+- Descripción del proyecto.
+- Arquitectura.
+- Tecnologías.
+- Requisitos previos.
+- Instalación.
+- Variables de entorno.
+- Configuración de las bases de datos.
+- Ejecución local.
+- Ejecución de pruebas.
+- Instrucciones de despliegue.
+- Capturas reales.
+- Usuarios académicos de demostración gestionados de forma segura.
+- Historial de cambios.
+- Automatización de compilación y pruebas.
+
+## 29. IMPLEMENTACIÓN PASO A PASO EN VISUAL STUDIO CODE
+
+Dividir el desarrollo en fases controladas:
+
+**Fase 1:** Arquitectura, preparación del entorno, comparación de opciones gratuitas, presupuesto S/ 0.00 y prueba temprana de conectividad remota de los tres motores. Resolver los bloqueos de alojamiento antes de avanzar al desarrollo de módulos.
+
+**Fase 2:** Creación e implementación de PostgreSQL.
+
+**Fase 3:** Creación e implementación de Oracle.
+
+**Fase 4:** Implementación de MongoDB.
+
+**Fase 5:** Creación del backend y conexiones multimotor.
+
+**Fase 6:** Desarrollo del frontend e identidad visual oficial MUNINEXUS.
+
+**Fase 7:** Autenticación, roles y permisos.
+
+**Fase 8:** Implementación de módulos municipales.
+
+**Fase 9:** Dashboard, consultas avanzadas y reportes.
+
+**Fase 10:** Centro de Bases de Datos.
+
+**Fase 11:** Pruebas, seguridad y optimización.
+
+**Fase 12:** GitHub y despliegue en la nube con planes gratuitos, HTTPS y subdominio del proveedor; verificación de cuotas, persistencia, seguridad y presupuesto.
+
+**Fase 13:** Evidencias, documentación y sustentación final.
+
+Para cada fase entregar:
+
+- Objetivo.
+- Archivos involucrados.
+- Rutas exactas.
+- Código completo.
+- Comandos de terminal para Windows PowerShell.
+- Instrucciones paso a paso.
+- Dependencias.
+- Resultados esperados.
+- Pruebas de aceptación.
+- Posibles errores y soluciones.
+- Archivo de instrucciones de actualización.
+- ZIP descargable y acumulativo cuando sea posible.
+
+Utilizar una nomenclatura consistente:
+
+- MUNINEXUS_FASE_01.zip.
+- MUNINEXUS_FASE_02.zip.
+- MUNINEXUS_FASE_03.zip.
+- Y así sucesivamente.
+
+Incluir un archivo `ACTUALIZACION_FASE_XX.txt` en cada entrega correspondiente.
+
+No entregar código incompleto ni pseudocódigo como implementación final.
+
+No modificar funcionalidades de fases anteriores sin justificarlo.
+
+Mantener el proyecto acumulativo, ordenado y ejecutable.
+
+## 30. PRUEBAS Y CONTROL DE CALIDAD
+
+Desarrollar un plan de pruebas con:
+
+- Pruebas unitarias.
+- Pruebas de integración.
+- Pruebas funcionales.
+- Pruebas de bases de datos.
+- Pruebas de API.
+- Pruebas de autenticación.
+- Pruebas de autorización.
+- Pruebas de concurrencia.
+- Pruebas de persistencia.
+- Pruebas responsive.
+- Pruebas de rendimiento.
+- Pruebas de errores de conexión.
+- Pruebas de recuperación.
+- Pruebas del sistema desplegado.
+
+Demostrar que:
+
+1. Una solicitud creada en la web se registra en PostgreSQL.
+2. Oracle ejecuta consultas y operaciones reales sobre su modelo.
+3. Una incidencia registrada en la web se almacena en MongoDB.
+4. Una ficha de inspección se almacena en MongoDB.
+5. Las encuestas se almacenan correctamente en MongoDB.
+6. Los gráficos se actualizan con datos persistidos.
+7. La información permanece después de cerrar sesión o recargar la página.
+8. Los permisos impiden operaciones no autorizadas.
+9. Los reportes coinciden con las bases de datos.
+10. La aplicación funciona desde su URL pública.
+11. PostgreSQL, Oracle y MongoDB tienen conexiones reales.
+12. El sistema presenta errores comprensibles cuando un motor no está disponible.
+13. La identidad visual de MUNINEXUS se mantiene correctamente en todos los dispositivos.
+14. La web, API y tres bases de datos funcionan remotamente desde otro dispositivo y otra red sin depender de la computadora de desarrollo.
+15. Los planes elegidos no requieren un dominio de pago ni generan cargos no autorizados; verificar las cuotas y la configuración de facturación.
+16. El arranque en frío, la recuperación tras suspensión y la restauración lógica se comprueban conforme a las capacidades de los proveedores.
+
+Documentar cada prueba con resultado esperado, resultado obtenido, estado y evidencia.
+
+No declarar aprobadas pruebas que no hayan sido ejecutadas.
+
+## 31. EVIDENCIAS OBLIGATORIAS
+
+Crear una matriz de evidencias identificadas mediante códigos.
+
+Considerar capturas de:
+
+- Instalación de herramientas.
+- Creación de las bases de datos.
+- Creación de tablas.
+- Modelos.
+- Datos insertados.
+- Consultas JOIN.
+- Subconsultas.
+- Vistas.
+- Funciones.
+- Procedimientos almacenados.
+- Triggers.
+- Usuarios y roles.
+- Operaciones MongoDB.
+- Portal web MUNINEXUS.
+- Dashboard.
+- Inicio de sesión.
+- Gestión de ciudadanos.
+- Registro de solicitudes.
+- Incidencias.
+- Inspecciones.
+- Reportes.
+- API REST.
+- GitHub.
+- Despliegue.
+- Consolas de los proveedores mostrando el plan gratuito, cuotas y estado, ocultando datos sensibles.
+- Presupuesto de infraestructura y configuración de facturación sin cargos no autorizados.
+- Prueba remota de los tres motores desde la URL pública.
+- Aplicación funcionando en la nube.
+- Pruebas de persistencia.
+- Pruebas de seguridad.
+- Diseño responsive.
+
+Cada evidencia deberá incluir título, código, explicación e interpretación.
+
+Cuando no se disponga todavía de una captura real, colocar temporalmente un espacio identificado como evidencia pendiente y proporcionar las instrucciones exactas para obtenerla.
+
+## 32. PRESENTACIÓN POWERPOINT
+
+Elaborar una presentación profesional superior en claridad y calidad visual al ejemplo hospitalario.
+
+Utilizar:
+
+- Relación de aspecto 16:9.
+- Identidad visual oficial MUNINEXUS.
+- Logotipo adjunto.
+- Azul marino profundo.
+- Turquesa tecnológico.
+- Azul claro.
+- Tipografía moderna.
+- Diagramas nítidos.
+- Gráficos profesionales.
+- Diseño consistente.
+
+Considerar aproximadamente entre 25 y 35 diapositivas principales, ajustadas a la sustentación de 20 minutos, y diapositivas técnicas adicionales como respaldo.
+
+Incluir:
+
+- Portada.
+- Integrantes.
+- Identidad de MUNINEXUS.
+- Contexto municipal.
+- Problemática.
+- Antecedentes académicos pertinentes.
+- Objetivos.
+- Requerimientos.
+- Arquitectura.
+- Selección de motores.
+- Modelo entidad-relación.
+- Modelo relacional.
+- Normalización.
+- PostgreSQL.
+- Consultas avanzadas PostgreSQL.
+- Oracle.
+- Consultas avanzadas Oracle.
+- Seguridad.
+- Bases de datos distribuidas.
+- Fragmentación horizontal.
+- Fragmentación vertical.
+- MongoDB.
+- Cassandra.
+- Análisis de datos.
+- Indicadores.
+- Sistema web.
+- Arquitectura de despliegue.
+- GitHub.
+- Resultados.
+- Conclusiones.
+- Recomendaciones.
+- Referencias académicas.
+
+Incluir notas del expositor y guion de sustentación.
+
+No saturar las diapositivas con código ilegible.
+
+Preparar un banco de al menos 30 preguntas técnicas que podría realizar el docente, con respuestas claras y justificadas.
+
+## 33. SUSTENTACIÓN FINAL
+
+La exposición deberá durar 20 minutos y considerar la participación de todos los integrantes.
+
+Preparar una distribución de tiempo que incluya:
+
+- Presentación del problema.
+- Diseño de datos.
+- PostgreSQL.
+- Oracle.
+- MongoDB.
+- Cassandra.
+- Arquitectura distribuida.
+- Análisis de datos.
+- Demostración de MUNINEXUS.
+- Conclusiones.
+
+La demostración práctica obligatoria estará centrada en:
+
+- PostgreSQL.
+- Oracle.
+- MongoDB.
+- Sistema web integrado.
+- Persistencia real de información.
+- Consultas avanzadas.
+- Dashboard.
+- Centro de Bases de Datos.
+
+Cassandra será explicado mediante sus fundamentos, arquitectura, modelo de datos, aplicación municipal y ejemplos CQL.
+
+Preparar un recorrido de demostración previamente probado.
+
+Mantener un plan alternativo local, datos de respaldo y capturas reales para contingencias de Internet, sin reemplazar el objetivo de demostrar el sistema desplegado.
+
+## 34. AUDITORÍA ESTRICTA DE LA RÚBRICA
+
+Antes de considerar finalizado el trabajo, actúa como un docente universitario extremadamente exigente.
+
+Evalúa los siguientes criterios oficiales:
+
+| Criterio | Puntaje máximo |
+|---|---:|
+| Análisis del problema y requerimientos | 2 |
+| Diseño de la base de datos relacional | 3 |
+| Implementación en PostgreSQL | 3 |
+| Implementación en Oracle | 3 |
+| Diseño de bases de datos distribuidas | 2 |
+| Implementación en MongoDB | 2 |
+| CassandraDB | 2 |
+| Análisis de datos e indicadores | 1 |
+| Calidad del informe técnico | 1 |
+| Sustentación y dominio del proyecto | 1 |
+| TOTAL | 20 |
+
+Aplicar los niveles oficiales:
+
+- 20 % del criterio: Deficiente.
+- 50 % del criterio: En proceso.
+- 75 % del criterio: Logro esperado.
+- 100 % del criterio: Logro destacado.
+
+Generar una matriz de evaluación con:
+
+- Criterio.
+- Requisito específico.
+- Puntaje máximo.
+- Capítulo o sección.
+- Página del informe.
+- Evidencia.
+- Script relacionado.
+- Funcionalidad web relacionada.
+- Estado de cumplimiento.
+- Observaciones.
+- Puntaje estimado.
+- Acción correctiva.
+
+No asignar automáticamente el puntaje máximo.
+
+Si existe un requisito sin evidencia, un script sin ejecutar, una conexión sin probar o una funcionalidad incompleta, indicarlo expresamente.
+
+Realizar una segunda revisión crítica buscando:
+
+- Errores técnicos.
+- Inconsistencias.
+- Omisiones.
+- Deficiencias de diseño.
+- Incumplimiento de la rúbrica.
+- Problemas de redacción.
+- Errores en APA 7.
+- Referencias no verificadas.
+- Inconsistencias entre los motores.
+- Funcionalidades incompletas.
+- Errores de identidad visual.
+- Denominaciones anteriores del proyecto.
+
+Verificar adicionalmente la incorporación y utilización académica de las seis tesis del repositorio UTP.
+
+No confundir los requisitos adicionales de calidad establecidos en este prompt con los criterios oficiales de calificación.
+
+## 35. ENTREGABLES FINALES
+
+Entregar progresivamente:
+
+1. Informe académico en Word.
+2. Informe académico final en PDF.
+3. Presentación PowerPoint editable.
+4. Diagramas técnicos editables.
+5. Diagramas de alta resolución.
+6. Scripts PostgreSQL.
+7. Scripts Oracle.
+8. Scripts MongoDB.
+9. Ejemplos teóricos CQL.
+10. Dataset CSV.
+11. Excel de análisis de datos.
+12. Código fuente completo.
+13. ZIP del proyecto MUNINEXUS.
+14. Manual de instalación.
+15. Manual técnico.
+16. Manual de usuario.
+17. Documentación de la API.
+18. Matriz de pruebas.
+19. Matriz de evidencias.
+20. Matriz de cumplimiento de la rúbrica.
+21. Matriz de análisis de las seis tesis como mínimo del repositorio UTP.
+22. Referencias bibliográficas verificadas en APA 7.
+23. Repositorio GitHub.
+24. URL pública del sistema desplegado.
+25. Guion de sustentación.
+26. Banco de preguntas y respuestas.
+27. Manual básico de identidad visual MUNINEXUS.
+28. Recursos gráficos del logotipo oficial.
+29. Matriz comparativa de proveedores gratuitos y presupuesto académico por componente.
+30. Manual de despliegue gratuito, reactivación y migración, con evidencias de conexión remota.
+31. Plan de contingencia y scripts de exportación lógica y recuperación.
+
+Los enlaces de GitHub y del despliegue se incorporarán únicamente cuando hayan sido creados y verificados.
+
+## 36. INSTRUCCIÓN FINAL DE EJECUCIÓN
+
+Comienza exclusivamente con la ETAPA I: desarrollo académico y diseño técnico.
+
+Antes de generar el informe:
+
+1. Analiza los ocho documentos académicos adjuntos.
+2. Analiza la imagen del logotipo oficial MUNINEXUS.
+3. Extrae todos los requisitos obligatorios.
+4. Identifica diferencias entre el sílabo, la rúbrica y los ejemplos.
+5. Aplica la precisión verbal del docente sobre la exclusión de CouchDB.
+6. Busca, verifica y selecciona un mínimo obligatorio de seis tesis del repositorio institucional de la UTP.
+7. Elabora la matriz de análisis bibliográfico.
+8. Define el alcance funcional y técnico de MUNINEXUS.
+9. Diseña la arquitectura preliminar de implementación y evalúa desde esta etapa alternativas gratuitas de frontend, backend y bases de datos, con presupuesto objetivo S/ 0.00, subdominio gratuito, matriz de decisión, restricciones y plan de contingencia. No asumir que Vercel es obligatorio ni que la infraestructura ya está validada; realizar la prueba de conectividad remota al inicio de la Etapa II si aún no existen cuentas.
+10. Genera la matriz de trazabilidad.
+11. Desarrolla integralmente los siete capítulos.
+12. Incorpora las citas de los libros y de las seis tesis como mínimo dentro del informe.
+13. Prepara los scripts y diagramas iniciales.
+14. Genera el informe Word con formato profesional.
+15. Realiza una auditoría estricta del contenido, referencias y rúbrica.
+16. Corrige todas las deficiencias identificadas que puedan resolverse en esta etapa.
+
+No te limites a presentar una propuesta, un índice o una explicación de lo que realizarás.
+
+Genera los entregables académicos que sea posible completar y deja identificadas las evidencias que requieren la implementación.
+
+No pases a la ETAPA II hasta que se indique expresamente iniciar la implementación.
+
+Durante la segunda etapa, desarrolla el sistema mediante fases acumulativas en Visual Studio Code, hasta lograr una aplicación funcional, con bases de datos reales, repositorio GitHub y despliegue público verificado, priorizando costo cero y sin adquirir dominio propio ni contratar servicios de pago sin autorización expresa.
+
+Mantén la máxima calidad académica, técnica, funcional, bibliográfica y visual durante todo el proyecto.
+
+El objetivo final es presentar MUNINEXUS como un proyecto universitario profesional, original, técnicamente sustentado, completamente coherente, visualmente sobresaliente y con evidencias reales de funcionamiento, capaz de alcanzar el nivel de logro destacado de la rúbrica del docente.
+
+**MUNINEXUS – Gestión Municipal Inteligente.**
+
+**Conectamos servicios, transformamos ciudades.**

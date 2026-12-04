@@ -1,0 +1,10 @@
+MUNINEXUS | ETAPA II | FASE 01 | 04/12/2026
+Objetivo: probar viabilidad de PostgreSQL, Oracle y MongoDB desde API remota con costo objetivo S/0.00.
+1. Extraer ZIP a C:\Proyectos (o ruta propia); abrir C:\Proyectos\muninexus en VS Code.
+2. Leer README.md y docs\architecture\GUIA_FASE_01.md. Iniciar por disponibilidad OCI Always Free, sin activar pago.
+3. No ejecutar database\postgresql, database\oracle ni database\mongodb hasta sus fases respectivas.
+4. Instalar Node.js 24 LTS, Git y VS Code. npm install; npm run check; npm test. Guardar package-lock.json generado en el repositorio. Se entregan versiones directas fijadas, no lock generado en este entorno.
+5. Configurar las cuentas gratuitas, el procedimiento Oracle y .env. Ejecutar API local y diagnóstico. Luego desplegar el mismo código en Render y repetir por HTTPS.
+6. Conservar evidencia de plan gratuito, resultado JSON y capturas de los tres motores; ocultar toda credencial. Ver lista de aceptación en docs\evidence\fase01\MATRIZ_ACEPTACION.csv.
+7. No iniciar Fase 02 si falta un motor, PL/SQL, CRUD o confirmación de presupuesto.
+Estado: código preparado; cuatro pruebas con dobles de prueba ejecutadas en Node 22.16.0 con type stripping experimental. Drivers y Node 24 no ejecutados aquí; no hay conexión ni despliegue real.

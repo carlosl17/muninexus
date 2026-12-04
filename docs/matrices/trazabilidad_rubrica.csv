@@ -1,0 +1,11 @@
+﻿Criterio,Puntaje máximo,Capítulo,Entregable,Estado
+Análisis del problema y requerimientos,2,Cap. I,"28 RF, 16 RNF, objetivos",Diseñado; validar criterios
+Diseño relacional y normalización,3,Cap. II,"22 tablas, diccionario y diagramas",Diseñado; validar restricciones y Crow’s Foot
+PostgreSQL,3,Cap. II–III,"DDL/DML, 15 JOIN, 8 sub, 5 vistas, 4 proc.",No ejecutado; roles/triggers y backup pendientes
+Oracle,3,Cap. II–III,"DDL/DML, 15 JOIN, 8 funciones, 4 proc.",No ejecutado; roles/triggers y backup pendientes
+Base distribuida,2,Cap. IV,"4 sedes, fragmentación, concurrencia",Diseño presentado
+MongoDB,2,Cap. V,"5 colecciones, CRUD, índices y agregación",No ejecutado; validación avanzada pendiente
+Cassandra,2,Cap. V,Modelo y 6 comandos CQL,Diseño teórico presentado
+Análisis de datos,1,Cap. VI,16 indicadores; CSV semilla,Exportación real y Excel pendientes
+Informe técnico,1,Documento,7 capítulos y bibliografía,Texto completo tesis e índices finales pendientes
+Sustentación,1,Etapa II,Guion preliminar,Demo y PPT pendientes

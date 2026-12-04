@@ -1,0 +1,11 @@
+digraph G {graph [rankdir=TB, bgcolor="white", pad="0.18", nodesep="0.30",ranksep="0.50"]; node [shape=box,style="rounded,filled",fillcolor="#eef5fa",color="#12334d",fontname="DejaVu Sans",fontsize=11,margin="0.15,0.10"];edge [color="#306879",fontname="DejaVu Sans",fontsize=9];
+a [label="Causas\nExcel aislado / datos duplicados"];
+b [label="Causas\nRoles y trazabilidad insuficientes"];
+c [label="Problema\nAtención fragmentada"];
+d [label="Efecto\nDemoras y reprocesos"];
+e [label="Efecto\nReportes inconsistentes"];
+a -> c [label=""];
+b -> c [label=""];
+c -> d [label=""];
+c -> e [label=""];
+}
