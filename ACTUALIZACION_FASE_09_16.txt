@@ -1,0 +1,14 @@
+MUNINEXUS V5.0 — actualización incremental de aplicación (alcance MVP)
+Extraer sobre D:\Proyectos\MUNINEXUS_POC conservando .env.local, package-lock.json y archivos de datos.
+No se cambian dependencias, variables existentes, API de diagnóstico ni bases de conexión.
+1. node --env-file=.env.local scripts/provision-usuarios.cjs
+2. npm.cmd run build
+3. npm.cmd run start (terminal abierta)
+4. En segunda terminal: node scripts/prueba-web.cjs
+5. Abrir http://localhost:3000 e iniciar sesión con el archivo PRIVADO indicado por el provisionador (fuera del repo). No enviar claves por chat ni publicar capturas de las claves.
+6. Prueba manual: admin crea trámite con ciudadano ficticio activo y sede de su cuenta (sede id 1). Ver historial, expediente MongoDB, evento Cassandra y cola. Cambiar estado a ASIGNADA. Confirmar persistencia tras recarga e iniciar sesión nuevamente. No repetir alta innecesariamente.
+7. Si pruebas OK, git add app lib/municipal.mjs lib/lab-queries.mjs scripts/provision-usuarios.cjs scripts/prueba-web.cjs ACTUALIZACION_FASE_09_16.txt; git commit -m "Integracion municipal multimotor MVP"; git push origin main. Render debe desplegar. Verificar URL con node scripts/prueba-web.cjs https://muninexus.onrender.com
+El antiguo control de conexiones queda en /diagnostico (clave de diagnóstico original). Portal público solo catálogo; datos y mutaciones autorizados por backend. Las tres cuentas son reales del esquema PostgreSQL y se activan con hash scrypt. La sesión expira en dos horas o al reiniciar el servidor; se conserva en memoria del navegador, no localStorage. El logout borra el token cliente, no revoca servidor.
+Integración: PostgreSQL es fuente transaccional; outbox persistente + upserts MongoDB/Cassandra, eventual consistency, reintento manual admin. Oracle administra su modelo académico separado. No hay transacción distribuida ni worker automático. Las cuentas semilla activadas modifican 3 filas de usuario; el backup F05 continúa siendo evidencia histórica, generar backup final tras cambios.
+Validación hecha en preparación: sintaxis Node y transpilación TS/TSX, 28 consultas autorizadas por motor extraídas de SQL original. No se pudo compilar Next.js completo aquí ni probar conexiones privadas. Pruebas cloud y de escritura pendientes de ejecución por usuario.
+Alcance limitado: 3 cuentas activas (ADMIN, OPERADOR, CIUDADANO); 3 roles adicionales no provisionados. Portal catálogo, trámites, historial, dashboard, CSV de hasta 100 filas, Oracle lectura de personal, lectura documental y eventos, laboratorio SELECT. No implementa registro libre de ciudadanos, CRUD de todos los catálogos, UI de reclamos/encuestas/notificaciones, administración de usuarios, exportación Excel/PDF, auditoría completa ni laboratorio de escrituras. Roles/triggers/respaldo Oracle pendientes. Sin promesa de 20/20.

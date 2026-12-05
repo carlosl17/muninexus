@@ -1,0 +1,1 @@
+Corrección incremental: detalle visible antes de tabla, desplazamiento automático, límite de espera de lecturas remotas y mensaje de timeout. No modifica conexiones ni datos. Validación estática de JS y TSX realizada; ejecutar build y prueba funcional.

@@ -1,0 +1,9 @@
+MUNINEXUS V5.0 - Actualizacion incremental F05/F06 (no es ZIP acumulativo completo).
+Extraer en D:\Proyectos\MUNINEXUS_POC, conservando .env.local y las conexiones.
+1. node --env-file=.env.local scripts/verificar-restauracion-pg.cjs
+2. Si paso 1 termina OK: node --env-file=.env.local scripts/implementar-oracle.cjs
+Archivos: 4 SQL originales de Oracle (anexos Etapa I) y 2 ejecutores Node.
+Verificacion estatica: sintaxis JS y analisis de 22 tablas y 14301 INSERT; no se ejecuto contra la nube desde este entorno.
+Oracle: usa MUNINEXUS_PROBE (no ADMIN), requiere CREATE TABLE, CREATE PROCEDURE, CREATE SEQUENCE y cuota suficiente; no cambia contrasenas ni reglas de red. Oracle confirma DDL implicitamente; si hay error, objetos DDL creados pueden permanecer. La carga DML se ejecuta por lotes, en una transaccion. Nunca borra tablas existentes. Si la semilla ya esta presente, comprueba cantidades; no certifica equivalencia de contenido de una carga previa.
+Pruebas previstas: 23 consultas, 5 vistas, 8 funciones y 4 procedimientos con rollback. Quedan pendientes seguridad con roles/login separados, triggers, restricciones, rendimiento y evidencias de Oracle segun rubrica.
+Conservar la copia de seguridad PG fuera del repositorio. No publicar credenciales o certificados. Rotar credenciales expuestas antes de uso real; pendiente por decision del usuario.
