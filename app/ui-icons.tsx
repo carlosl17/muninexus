@@ -1,0 +1,28 @@
+import type { ReactNode } from 'react';
+const icons: Record<string, ReactNode> = {
+ catalog:<><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 9v12"/></>,
+ shop:<><path d="M3 10l2-6h14l2 6M4 10v10h16V10M8 20v-6h8v6M3 10c0 3 6 3 6 0 0 3 6 3 6 0 0 3 6 3 6 0"/></>,
+ leaf:<><path d="M20 4c-9 0-15 4-15 11a5 5 0 0 0 5 5c7 0 10-6 10-16ZM4 21l10-10"/></>,
+ close:<path d="m6 6 12 12M18 6 6 18"/>,
+ dashboard:<><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></>,
+ list:<><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></>,
+ create:<><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M12 7v10M7 12h10"/></>,
+ oracle:<><path d="M3 21h18M5 21V9l7-6 7 6v12M9 21v-6h6v6M9 10h.01M15 10h.01"/></>,
+ mongo:<><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v10H3zM3 11h18"/></>,
+ cassandra:<><circle cx="5" cy="12" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="19" cy="19" r="2"/><path d="m7 11 10-5M7 13l10 5"/></>,
+ lab:<><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-16-4 20"/></>,
+ back:<path d="M19 12H5m7-7-7 7 7 7"/>,
+ home:<><path d="m3 10 9-7 9 7M5 9v12h14V9M10 21v-7h4v7"/></>,
+ arrow:<path d="M5 12h14m-7-7 7 7-7 7"/>,
+ refresh:<><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6 7a7 7 0 0 1 12-1l2 3M4 15l2 3a7 7 0 0 0 12-1"/></>,
+ eye:<><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="2.5"/></>,
+ eyeoff:<><path d="m3 3 18 18M10 6a12 12 0 0 1 2 0c6.5 0 10 6 10 6a15 15 0 0 1-3 3M6 7a15 15 0 0 0-4 5s3.5 6 10 6a11 11 0 0 0 4-1"/></>,
+ users:<><circle cx="9" cy="8" r="3"/><path d="M3 20v-3a6 6 0 0 1 12 0v3M16 5a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 5"/></>,
+ check:<><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></>,
+ clock:<><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></>,
+ shield:<><path d="m12 3 8 3v6c0 5-4 8-8 10-4-2-8-5-8-10V6z"/><path d="m8 12 3 3 5-6"/></>,
+ logout:<><path d="M10 17l5-5-5-5m5 5H3M13 3h7v18h-7"/></>,
+ database:<><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></>,
+ search:<><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></>,
+};
+export function UiIcon({name, size=18}:{name:string;size?:number}) {return <svg aria-hidden="true" className="ui-icon" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round">{icons[name]||icons.list}</svg>}
