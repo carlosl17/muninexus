@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.vercel/
+.env*
+!.env.example
+*.pem
+*.key
+*.zip
+*.tsbuildinfo
+*.p12
+*.sso
+*.jks
+evidencias/

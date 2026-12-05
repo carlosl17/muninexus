@@ -1,0 +1,28 @@
+
+> muninexus-poc@0.1.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: sin secretos, cuatro estados sin configurar; nunca simula conexión
+ok 1 - sin secretos, cuatro estados sin configurar; nunca simula conexión
+  ---
+  duration_ms: 1.592162
+  type: 'test'
+  ...
+# Subtest: token obligatorio y de longitud mínima
+ok 2 - token obligatorio y de longitud mínima
+  ---
+  duration_ms: 0.603961
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 96.239001
+
+Instalación: EAI_AGAIN registry.npmjs.org. Compilación y conexiones no ejecutadas.

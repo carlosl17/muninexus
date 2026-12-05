@@ -1,0 +1,5 @@
+FASE 04 V5.0 — paquete independiente POC, no acumulativo.
+Nuevos: app/ (Next.js UI y ruta POST), lib/diagnostics.mjs (4 adaptadores), database/cassandra/00_health_probe.cql, scripts/diagnostico.mjs, tests/, docs/, configuraciones y README.
+Pruebas ejecutadas: npm test (2 aprobadas). Sin credenciales: estados unconfigured. Token de diagnóstico obligatorio, compara hashes.
+Bloqueo: npm install --package-lock-only falló con EAI_AGAIN registry.npmjs.org. Build y dependencias pendientes. No se ha desplegado ni probado motor remoto. No se ha auditado código previo. No se ha aplicado logo aprobado (no suministrado). No sustituir carpeta original.
+Siguiente puerta: ejecutar instalación y build en PC; configurar un motor a la vez; verificar los cuatro en local y URL cloud; consolidar matriz de evidencias y adaptar a repositorio existente.

@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {diagnose,authorized} from '../lib/diagnostics.mjs';
+test('sin secretos, cuatro estados sin configurar; nunca simula conexión',async()=>{const r=await diagnose({});assert.equal(r.length,4);assert.ok(r.every(x=>x.status==='unconfigured'&&x.ms===null&&x.result===null));});
+test('token obligatorio y de longitud mínima',()=>{assert.equal(authorized('abc','abc'),false);assert.equal(authorized('a'.repeat(32),'a'.repeat(32)),true);assert.equal(authorized('b'.repeat(32),'a'.repeat(32)),false);assert.equal(authorized(undefined,'a'.repeat(32)),false);});
